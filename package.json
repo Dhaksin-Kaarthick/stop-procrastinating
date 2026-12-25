@@ -9,7 +9,7 @@
     "start": "next start",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "eval": "vitest run --config eval/vitest.config.ts --no-file-parallelism"
+    "eval": "vitest run --config eval/vitest.config.ts 1-draw && vitest run --config eval/vitest.config.ts 2-read && vitest run --config eval/vitest.config.ts 3-score"
   },
   "dependencies": {
     "next": "^16.5.3",
