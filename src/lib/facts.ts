@@ -3,6 +3,9 @@ export const FIELD_KEYS = [
   "subject",
   "sender",
   "recipient_name",
+  "total_amount",
+  "amount_paid",
+  "payment_status",
   "amount_due",
   "due_date",
   "reference_number",
@@ -25,6 +28,16 @@ export type Facts = Record<FieldKey, Fact>;
 /** Getting one of these wrong can cost the user money or a deadline. */
 export const CRITICAL: FieldKey[] = ["amount_due", "due_date", "reference_number"];
 
+export const MONEY: FieldKey[] = ["total_amount", "amount_paid", "amount_due"];
+
+export const CHOICES: Partial<Record<FieldKey, readonly string[]>> = {
+  document_type: ["bill", "notice", "letter", "other"],
+  payment_status: ["paid", "partly_paid", "unpaid"],
+};
+
+/** A location wider than this share of the page doesn't point at anything. */
+export const MAX_PROOF_AREA = 0.15;
+
 /** Provisional. To be set from the accuracy test. */
 export const MIN_CONFIDENCE = 0.8;
 
@@ -39,7 +52,14 @@ export const EXTRACT_SCHEMA = {
     subject: { type: "string", description: "What the document is about, from its heading or subject line, such as: shortage of attendance" },
     sender: { type: "string", description: "Organisation or person who issued the document" },
     recipient_name: { type: "string", description: "Person the document is addressed to" },
-    amount_due: { type: "number", description: "Total amount payable now, in rupees" },
+    total_amount: { type: "number", description: "Final total of the bill in rupees, before taking off any payment. Use the figure in the total row" },
+    amount_paid: { type: "number", description: "Amount already paid or given in advance, in rupees, including handwritten notes such as: Paid 5000" },
+    payment_status: {
+      type: "string",
+      enum: ["paid", "partly_paid", "unpaid"],
+      description: "paid if there is a PAID stamp or note for the full amount; partly_paid if only part or an advance was paid. Leave empty if the page doesn't say",
+    },
+    amount_due: { type: "number", description: "Balance still to be paid now, in rupees, after any payment or advance. Leave empty if it is fully paid" },
     due_date: { type: "string", description: "Last date to pay or respond, as YYYY-MM-DD. Not the issue date" },
     reference_number: { type: "string", description: "Bill, consumer, account or notice number, exactly as printed" },
     requested_action: { type: "string", description: "What the recipient is asked to do, in one short English sentence" },
@@ -59,7 +79,9 @@ export function isRealDate(value: string): boolean {
 export function isValidValue(key: FieldKey, value: string): boolean {
   if (!value.trim()) return false;
   if (key === "due_date") return isRealDate(value);
-  if (key === "amount_due") return /^\d+(\.\d{1,2})?$/.test(value) && Number(value) > 0;
+  const choices = CHOICES[key];
+  if (choices) return choices.includes(value);
+  if (MONEY.includes(key)) return /^\d+(\.\d{1,2})?$/.test(value) && Number(value) > 0;
   return true;
 }
 
@@ -67,7 +89,41 @@ function toBox(source: unknown): Fact["box"] {
   const s = source as { bbox_norm?: unknown; region_norm?: unknown } | undefined;
   const box = s?.bbox_norm ?? s?.region_norm;
   if (!Array.isArray(box) || box.length !== 4) return null;
-  return box.every((n) => typeof n === "number" && n >= 0 && n <= 1) ? (box as Fact["box"]) : null;
+  if (!box.every((n) => typeof n === "number" && n >= 0 && n <= 1)) return null;
+  const [x1, y1, x2, y2] = box as number[];
+  return (x2 - x1) * (y2 - y1) <= MAX_PROOF_AREA ? [x1, y1, x2, y2] : null;
+}
+
+const NOTHING: Fact = { value: null, confidence: 0, status: "missing", box: null };
+
+/** Checks that total, payment and balance agree. High confidence in one number doesn't mean it is the right one. */
+function checkPayment(facts: Facts): void {
+  const { total_amount, amount_paid, amount_due, payment_status } = facts;
+  const amount = (fact: Fact) => (fact.value === null ? null : Number(fact.value));
+  const total = amount(total_amount);
+  const paid = amount(amount_paid);
+  const due = amount(amount_due);
+
+  if (payment_status.value === "paid" || (total !== null && paid !== null && paid >= total)) {
+    const known = payment_status.value === "paid";
+    const status = known && payment_status.status === "confirmed" ? "confirmed" : "check";
+    facts.payment_status = { ...(known ? payment_status : amount_paid), value: "paid", status };
+    facts.amount_due = NOTHING;
+  } else if (total !== null && paid !== null) {
+    const balance = Math.round((total - paid) * 100) / 100;
+    if (due !== balance) facts.amount_due = { value: String(balance), confidence: 0, status: "check", box: null };
+  } else if (due !== null && (paid !== null || payment_status.value === "partly_paid")) {
+    facts.amount_due = { ...amount_due, status: "check" };
+  } else if (due === null && total !== null && payment_status.value === "unpaid") {
+    facts.amount_due = { value: String(total), confidence: 0, status: "check", box: null };
+  }
+}
+
+/** Applies a correction from the user. Changing a payment detail works out the balance again. */
+export function withEdit(facts: Facts, key: FieldKey, fact: Fact): Facts {
+  const next = { ...facts, [key]: fact };
+  if (["total_amount", "amount_paid", "payment_status"].includes(key)) checkPayment(next);
+  return next;
 }
 
 /** Turns a Document AI Extract result into facts, marking anything doubtful for the user to check. */
@@ -77,15 +133,17 @@ export function toFacts(raw: { result?: unknown; annotations?: unknown }): Facts
   const facts = {} as Facts;
   for (const key of FIELD_KEYS) {
     const rawValue = result[key];
-    const value = rawValue === null || rawValue === undefined ? "" : String(rawValue).trim();
+    const empty = rawValue === null || rawValue === undefined || (key === "amount_paid" && Number(rawValue) === 0);
+    const value = empty ? "" : String(rawValue).trim();
     const confidence = Number(annotations[key]?.confidence ?? 0);
     const box = toBox(annotations[key]?.sources?.[0]);
     let status: FactStatus = "ok";
     if (!value) status = "missing";
     else if (!isValidValue(key, value) || confidence < MIN_CONFIDENCE) status = "check";
-    else if (CRITICAL.includes(key) && !box) status = "check";
+    else if ((CRITICAL.includes(key) || MONEY.includes(key)) && !box) status = "check";
     facts[key] = { value: value || null, confidence, status, box };
   }
+  checkPayment(facts);
   return facts;
 }
 
@@ -94,7 +152,7 @@ export const dateInWords = (date: string) =>
   new Intl.DateTimeFormat("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${date}T00:00:00Z`));
 
 /** 1840 as "₹1,840". */
-export const inRupees = (amount: string) => `₹${Number(amount).toLocaleString("en-IN")}`;
+export const inRupees = (amount: string) => `₹${Number(amount).toLocaleString("en-IN", { minimumFractionDigits: Number.isInteger(Number(amount)) ? 0 : 2 })}`;
 
 export function emptyFacts(): Facts {
   return toFacts({});

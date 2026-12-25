@@ -29,6 +29,8 @@ It never pays or sends anything.
 
 ## How it avoids wrong numbers
 
+- An amount, date or reference with no clear position on the page must be confirmed, however confident the reading is.
+- Total, payment and balance must add up. If they don't, the balance is worked out again and you confirm it.
 - Unconfirmed values are hidden from the model.
 - Every number and named date the agent writes must match a checked value, your own request or today's date. Otherwise it is rejected and rewritten.
 - A translation that changes a number is dropped, and the English is shown.
@@ -52,6 +54,8 @@ Run the tests with `npm test`.
 ## Status
 
 Working with live Sarvam results on the two sample documents (a bill and a notice), with explanations in English, Tamil and Hindi, and spoken requests. Two clean samples are not an accuracy measurement.
+
+Handwriting is harder. In four tries on one handwritten shop bill, the total was misread three times (₹75,400 for ₹35,400). The app asks for confirmation in that case, so check amounts on handwritten pages carefully.
 
 Still to come: a measured accuracy report, tests on real phone photos, and PDF support.
 

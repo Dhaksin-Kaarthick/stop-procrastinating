@@ -49,6 +49,7 @@ export function findUnsupported(text: string, facts: Facts, request: string, tod
 
 /** Returns why a reminder can't be made, or null if it can. */
 export function checkReminder(date: string, facts: Facts, today: string): string | null {
+  if (usable(facts, "payment_status") === "paid") return "This bill is already paid, so it needs no reminder.";
   if (!isRealDate(date)) return "The date must be a real date written as YYYY-MM-DD.";
   if (date !== usable(facts, "due_date")) return "The date must be the checked due date from the document.";
   if (date < today) return "The due date has already passed. Tell the user it is overdue instead.";

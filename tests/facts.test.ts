@@ -27,8 +27,8 @@ test("absent values are missing", () => {
 });
 test("the wider region is used when there is no exact box", () => {
   const raw = rawBill();
-  raw.annotations.amount_due.sources = [{ region_norm: [0, 0, 1, 0.5] }];
-  expect(toFacts(raw).amount_due.box).toEqual([0, 0, 1, 0.5]);
+  raw.annotations.amount_due.sources = [{ region_norm: [0, 0, 1, 0.1] }];
+  expect(toFacts(raw).amount_due.box).toEqual([0, 0, 1, 0.1]);
 });
 test("facts from the browser are validated again", () => {
   const facts = bill();

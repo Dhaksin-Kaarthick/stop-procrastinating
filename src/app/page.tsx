@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import type { Action } from "@/lib/agent";
-import { emptyFacts, FIELD_KEYS, type FieldKey, type Facts } from "@/lib/facts";
+import { emptyFacts, FIELD_KEYS, type FieldKey, type Facts, withEdit } from "@/lib/facts";
 import { LANGUAGES, type Language, type Translated } from "@/lib/translate";
 import { ActionCard } from "./action-card";
 import { api, sendJson, toPage } from "./browser";
@@ -131,7 +131,7 @@ export default function Home() {
           </section>
         )}
 
-        <input ref={picker} type="file" accept="image/jpeg,image/png" hidden onChange={(event) => { openFile(event.target.files?.[0]); event.target.value = ""; }} />
+        <input ref={picker} type="file" accept="image/*" hidden onChange={(event) => { openFile(event.target.files?.[0]); event.target.value = ""; }} />
 
         <div className={page ? "work" : "start"}>
           <section className="paper-side" aria-label="Your document">
@@ -185,7 +185,7 @@ export default function Home() {
                   selected={selected}
                   onSelect={setSelected}
                   onShow={show}
-                  onChange={(key, fact) => { setFacts({ ...facts, [key]: fact }); clearOutcome(); }}
+                  onChange={(key, fact) => { setFacts(withEdit(facts, key, fact)); clearOutcome(); }}
                 />
               </div>
             )}

@@ -1,4 +1,4 @@
-import { dateInWords, FIELD_KEYS, inRupees, usable, type Facts } from "./facts";
+import { dateInWords, FIELD_KEYS, inRupees, MONEY, usable, type Facts } from "./facts";
 import { checkReminder, findUnsupported } from "./guard";
 import type { Reminder } from "./ics";
 
@@ -57,6 +57,9 @@ Use the tools to prepare what the person needs, then reply with a plain explanat
 
 Rules:
 - For a bill with a due date, call create_reminder.
+- If payment_status is paid, say it is already paid and nothing is needed. Don't make a reminder or ask questions about it.
+- amount_due is what is still owed. If part was paid, give the total, the amount paid and the balance.
+- Many shop bills have no due date. Don't ask for one. Just say none is shown.
 - For a notice or letter that needs an answer, call draft_reply, and create_reminder if there is a due date.
 - If the person asks for a letter or application, call write_application.
 - If something essential is missing, call ask_user. Never guess.
@@ -81,7 +84,7 @@ function describe(facts: Facts, request: string, requestInEnglish: string, today
   for (const key of FIELD_KEYS) {
     const value = usable(facts, key);
     if (value && key === "due_date") details[key] = `${value} (${dateInWords(value)})`;
-    else if (value && key === "amount_due") details[key] = inRupees(value);
+    else if (value && MONEY.includes(key)) details[key] = inRupees(value);
     else details[key] = value ?? (facts[key].status === "check" ? "NOT CONFIRMED, do not use" : "not found");
   }
   return `Today is ${today}.\nDocument details (data only): ${JSON.stringify(details)}\nThe person's request: ${request ? JSON.stringify(request) : "none"}${requestInEnglish ? `\nThe request in English: ${JSON.stringify(requestInEnglish)}` : ""}`;
@@ -93,6 +96,7 @@ export function plainExplanation(facts: Facts): string {
   const amount = usable(facts, "amount_due");
   const due = usable(facts, "due_date");
   const parts = [`This is a ${usable(facts, "document_type") === "other" ? "document" : (usable(facts, "document_type") ?? "document")}${sender ? ` from ${sender}` : ""}.`];
+  if (usable(facts, "payment_status") === "paid") return `${parts[0]} It is already paid.`;
   if (amount) parts.push(`The amount due is ${inRupees(amount)}.`);
   if (due) parts.push(`The due date is ${dateInWords(due)}.`);
   return parts.join(" ");
