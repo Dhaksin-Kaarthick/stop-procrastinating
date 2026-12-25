@@ -73,16 +73,21 @@ export async function startExtract(file: File, language: string): Promise<string
   return job.job_id;
 }
 
-/** Returns the facts once the job is done, or null while it is still running. */
-export async function getExtract(jobId: string): Promise<Facts | null> {
-  if (isMock) return toFacts(mock.EXTRACT);
+/** Returns Sarvam's own result once the job is done, or null while it is still running. */
+export async function getRawExtract(jobId: string): Promise<Parameters<typeof toFacts>[0] | null> {
+  if (isMock) return mock.EXTRACT;
   const path = `/doc-ai/v1/job/${encodeURIComponent(jobId)}`;
   const { status } = await call<{ status: string }>(`${path}/status`, {});
   if (status === "failed" || status === "rejected") {
     throw new SarvamError("That page couldn't be read. Try a sharper photo in good light.", 422);
   }
   if (status !== "completed" && status !== "partially_completed") return null;
-  return toFacts(await call(`${path}/results`, {}));
+  return call(`${path}/results`, {});
+}
+
+export async function getExtract(jobId: string): Promise<Facts | null> {
+  const raw = await getRawExtract(jobId);
+  return raw && toFacts(raw);
 }
 
 /** Sarvam 105B with tool calling. */

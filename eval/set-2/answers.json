@@ -1,0 +1,302 @@
+{
+ "01-en-bill-clean": {
+  "document_type": "bill",
+  "sender": "Pearl City Electric Works",
+  "total_amount": "1573",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "1573",
+  "due_date": "2027-01-05",
+  "reference_number": "PC-3924-356"
+ },
+ "02-en-bill-tilted": {
+  "document_type": "bill",
+  "sender": "Kaveri Water Supply Board",
+  "total_amount": "1934",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "1934",
+  "due_date": "2027-01-03",
+  "reference_number": "PC-2813-481"
+ },
+ "03-en-bill-blurred": {
+  "document_type": "bill",
+  "sender": "Green Field Apartments Association",
+  "total_amount": "1533",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "1533",
+  "due_date": "2027-01-08",
+  "reference_number": "GF-1559-215"
+ },
+ "04-en-bill-small": {
+  "document_type": "bill",
+  "sender": "Kaveri Water Supply Board",
+  "total_amount": "2504",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "2504",
+  "due_date": "2027-01-28",
+  "reference_number": "SG-4134-147"
+ },
+ "05-en-bill-dark": {
+  "document_type": "bill",
+  "sender": "Kaveri Water Supply Board",
+  "total_amount": "2212",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "2212",
+  "due_date": "2027-01-14",
+  "reference_number": "KW-9751-574"
+ },
+ "06-en-late-fee-clean": {
+  "document_type": "bill",
+  "sender": "Pearl City Electric Works",
+  "total_amount": "1583",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "1583",
+  "due_date": "2027-01-24",
+  "reference_number": "GF-1640-742"
+ },
+ "07-en-overdue-clean": {
+  "document_type": "bill",
+  "sender": "Mullai Broadband Services",
+  "total_amount": "662",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "662",
+  "due_date": "2026-12-22",
+  "reference_number": "SG-3812-912"
+ },
+ "08-en-part-paid-clean": {
+  "document_type": "bill",
+  "sender": "Royal Tailors",
+  "total_amount": "7700",
+  "amount_paid": "1700",
+  "payment_status": "partly_paid",
+  "amount_due": "6000",
+  "due_date": null,
+  "reference_number": "PC-8806-927"
+ },
+ "09-en-paid-creased": {
+  "document_type": "bill",
+  "sender": "City Hardware Stores",
+  "total_amount": "5700",
+  "amount_paid": null,
+  "payment_status": "paid",
+  "amount_due": null,
+  "due_date": null,
+  "reference_number": "MB-4107-583"
+ },
+ "10-en-part-paid-handwritten-tilted": {
+  "document_type": "bill",
+  "sender": "Anbu Furniture Mart",
+  "total_amount": "4500",
+  "amount_paid": "2300",
+  "payment_status": "partly_paid",
+  "amount_due": "2200",
+  "due_date": null,
+  "reference_number": "SG-4557-859"
+ },
+ "11-en-part-paid-handwritten-dark": {
+  "document_type": "bill",
+  "sender": "Royal Tailors",
+  "total_amount": "3600",
+  "amount_paid": "3000",
+  "payment_status": "partly_paid",
+  "amount_due": "600",
+  "due_date": null,
+  "reference_number": "SG-3040-624"
+ },
+ "12-en-paid-handwritten-creased": {
+  "document_type": "bill",
+  "sender": "Anbu Furniture Mart",
+  "total_amount": "5000",
+  "amount_paid": null,
+  "payment_status": "paid",
+  "amount_due": null,
+  "due_date": null,
+  "reference_number": "GF-2296-436"
+ },
+ "13-en-no-date-handwritten-clean": {
+  "document_type": "bill",
+  "sender": "City Hardware Stores",
+  "total_amount": "5700",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "5700",
+  "due_date": null,
+  "reference_number": "SG-7735-117"
+ },
+ "14-en-no-date-handwritten-small": {
+  "document_type": "bill",
+  "sender": "Lotus Cloth House",
+  "total_amount": "5200",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "5200",
+  "due_date": null,
+  "reference_number": "PC-2109-511"
+ },
+ "15-en-notice-clean": {
+  "document_type": "notice",
+  "sender": "Neythal Public School",
+  "total_amount": null,
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": null,
+  "due_date": "2027-01-04",
+  "reference_number": "SG-1152-547"
+ },
+ "16-en-notice-creased": {
+  "document_type": "notice",
+  "sender": "Neythal Public School",
+  "total_amount": null,
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": null,
+  "due_date": "2027-01-17",
+  "reference_number": "KW-6020-517"
+ },
+ "17-en-info-clean": {
+  "document_type": "letter",
+  "sender": "Neythal Public School",
+  "total_amount": null,
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": null,
+  "due_date": null,
+  "reference_number": "PC-7937-192"
+ },
+ "18-en-trick-clean": {
+  "document_type": "notice",
+  "sender": "Palai Institute of Technology",
+  "total_amount": null,
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": null,
+  "due_date": "2027-01-14",
+  "reference_number": "MB-9393-408"
+ },
+ "19-ta-bill-clean": {
+  "document_type": "bill",
+  "sender": "குறிஞ்சி எரிவாயு நிறுவனம்",
+  "total_amount": "2258",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "2258",
+  "due_date": "2027-01-22",
+  "reference_number": "PC-3278-164"
+ },
+ "20-ta-bill-tilted": {
+  "document_type": "bill",
+  "sender": "காவிரி குடிநீர் வாரியம்",
+  "total_amount": "939",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "939",
+  "due_date": "2027-01-11",
+  "reference_number": "SG-4350-329"
+ },
+ "21-ta-bill-small": {
+  "document_type": "bill",
+  "sender": "குறிஞ்சி எரிவாயு நிறுவனம்",
+  "total_amount": "2435",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "2435",
+  "due_date": "2027-01-05",
+  "reference_number": "PC-1078-180"
+ },
+ "22-ta-part-paid-clean": {
+  "document_type": "bill",
+  "sender": "தாமரை துணிக்கடை",
+  "total_amount": "5700",
+  "amount_paid": "3200",
+  "payment_status": "partly_paid",
+  "amount_due": "2500",
+  "due_date": null,
+  "reference_number": "GF-3299-389"
+ },
+ "23-ta-notice-clean": {
+  "document_type": "notice",
+  "sender": "நெய்தல் அரசு மேல்நிலைப் பள்ளி",
+  "total_amount": null,
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": null,
+  "due_date": "2027-01-21",
+  "reference_number": "MB-7994-834"
+ },
+ "24-ta-notice-dark": {
+  "document_type": "notice",
+  "sender": "நெய்தல் அரசு மேல்நிலைப் பள்ளி",
+  "total_amount": null,
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": null,
+  "due_date": "2027-01-13",
+  "reference_number": "MB-4641-308"
+ },
+ "25-hi-bill-clean": {
+  "document_type": "bill",
+  "sender": "सूर्या विद्युत केंद्र",
+  "total_amount": "1802",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "1802",
+  "due_date": "2027-01-24",
+  "reference_number": "GF-3775-857"
+ },
+ "26-hi-bill-tilted": {
+  "document_type": "bill",
+  "sender": "गंगा जल आपूर्ति बोर्ड",
+  "total_amount": "1816",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "1816",
+  "due_date": "2027-01-12",
+  "reference_number": "SG-6184-661"
+ },
+ "27-hi-bill-small": {
+  "document_type": "bill",
+  "sender": "गंगा जल आपूर्ति बोर्ड",
+  "total_amount": "747",
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": "747",
+  "due_date": "2027-01-05",
+  "reference_number": "PC-8916-452"
+ },
+ "28-hi-part-paid-clean": {
+  "document_type": "bill",
+  "sender": "कमल वस्त्र भंडार",
+  "total_amount": "4900",
+  "amount_paid": "2400",
+  "payment_status": "partly_paid",
+  "amount_due": "2500",
+  "due_date": null,
+  "reference_number": "KW-2968-750"
+ },
+ "29-hi-notice-clean": {
+  "document_type": "notice",
+  "sender": "आदर्श उच्च विद्यालय",
+  "total_amount": null,
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": null,
+  "due_date": "2027-01-22",
+  "reference_number": "PC-3320-996"
+ },
+ "30-hi-notice-dark": {
+  "document_type": "notice",
+  "sender": "आदर्श उच्च विद्यालय",
+  "total_amount": null,
+  "amount_paid": null,
+  "payment_status": null,
+  "amount_due": null,
+  "due_date": "2027-01-23",
+  "reference_number": "MB-2909-245"
+ }
+}

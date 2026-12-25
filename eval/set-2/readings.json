@@ -1,0 +1,5056 @@
+{
+ "01-en-bill-clean": {
+  "result": {
+   "document_type": "bill",
+   "subject": "BILL",
+   "sender": "Pearl City Electric Works",
+   "recipient_name": "Rohit Verma",
+   "total_amount": 1573,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-05",
+   "reference_number": "PC-3924-356",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0af9-7950-8ae6-6859e6eb5a21",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.060000000000000005,
+       0.15333333333333332,
+       0.146,
+       0.19416666666666668
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0af9-7950-8ae6-6859e6eb5a21",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.072,
+       0.165,
+       0.136,
+       0.18333333333333332
+      ],
+      "region_norm": [
+       0.060000000000000005,
+       0.15333333333333332,
+       0.146,
+       0.19416666666666668
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9766,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0af9-7950-8ae6-6859e6eb5a21",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.278,
+       0.06833333333333333,
+       0.723,
+       0.09833333333333333
+      ],
+      "region_norm": [
+       0.266,
+       0.05833333333333334,
+       0.733,
+       0.10333333333333333
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0af9-7950-8ae6-6859e6eb5a21",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.302,
+       0.275,
+       0.453,
+       0.2916666666666667
+      ],
+      "region_norm": [
+       0.060000000000000005,
+       0.265,
+       0.464,
+       0.3025
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0af9-7950-8ae6-6859e6eb5a21",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.828,
+       0.6375,
+       0.909,
+       0.6625
+      ],
+      "region_norm": [
+       0.0565,
+       0.6275,
+       0.9235,
+       0.6716666666666666
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.79,
+    "normalized_value": "2027-01-05",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0af9-7950-8ae6-6859e6eb5a21",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.751,
+       0.6975,
+       0.909,
+       0.7166666666666667
+      ],
+      "region_norm": [
+       0.055510000000000004,
+       0.6858333333333333,
+       0.92149,
+       0.73
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0af9-7950-8ae6-6859e6eb5a21",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.302,
+       0.23333333333333334,
+       0.465,
+       0.25
+      ],
+      "region_norm": [
+       0.060000000000000005,
+       0.2225,
+       0.476,
+       0.26166666666666666
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0af9-7950-8ae6-6859e6eb5a21",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.055510000000000004,
+       0.6858333333333333,
+       0.92149,
+       0.73
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "02-en-bill-tilted": {
+  "result": {
+   "document_type": "bill",
+   "subject": "BILL",
+   "sender": "Kaveri Water Supply Board",
+   "recipient_name": "Divya Nair",
+   "total_amount": 1934,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": 1934,
+   "due_date": "2027-01-03",
+   "reference_number": "PC-2813-481",
+   "requested_action": "Pay the total amount of Rs 1,934 by 03/01/2027."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0df8-7897-bd75-7618b1386a81",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.11895929694727105,
+       0.14969613259668507,
+       0.1983395004625347,
+       0.19205603788476716
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0df8-7897-bd75-7618b1386a81",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.13043478260869565,
+       0.16022099447513813,
+       0.1887141535615171,
+       0.18074191002367798
+      ],
+      "region_norm": [
+       0.11895929694727105,
+       0.14969613259668507,
+       0.1983395004625347,
+       0.19205603788476716
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9766,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0df8-7897-bd75-7618b1386a81",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.3089731729879741,
+       0.07971586424625099,
+       0.7567067530064755,
+       0.1270718232044199
+      ],
+      "region_norm": [
+       0.296572617946346,
+       0.06919100236779795,
+       0.7691073080481036,
+       0.13917521704814523
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9877,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0df8-7897-bd75-7618b1386a81",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.333950046253469,
+       0.27624309392265195,
+       0.45235892691951896,
+       0.2991318074191002
+      ],
+      "region_norm": [
+       0.1106336725254394,
+       0.2562470402525651,
+       0.4638344125809436,
+       0.31044593528018943
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9927,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0df8-7897-bd75-7618b1386a81",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.08001850138760408,
+       0.5979992107340174,
+       0.8820536540240518,
+       0.6853472770323599
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 0.9927,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0df8-7897-bd75-7618b1386a81",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.08001850138760408,
+       0.5979992107340174,
+       0.8820536540240518,
+       0.6853472770323599
+      ]
+     }
+    ]
+   },
+   "due_date": {
+    "confidence": 0.79,
+    "normalized_value": "2027-01-03",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0df8-7897-bd75-7618b1386a81",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.07167437557816836,
+       0.6532478295185478,
+       0.8755966697502313,
+       0.7398066298342542
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9805,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0df8-7897-bd75-7618b1386a81",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.3367252543940796,
+       0.23677979479084452,
+       0.4856614246068455,
+       0.2612470402525651
+      ],
+      "region_norm": [
+       0.11340888066604995,
+       0.21599447513812153,
+       0.49806197964847365,
+       0.27256116811365433
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.6935,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-0df8-7897-bd75-7618b1386a81",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.08001850138760408,
+       0.5979992107340174,
+       0.8820536540240518,
+       0.6853472770323599
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "03-en-bill-blurred": {
+  "result": {
+   "document_type": "bill",
+   "subject": "BILL",
+   "sender": "Green Field Apartments Association",
+   "recipient_name": "Kavin Raj",
+   "total_amount": 1533,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-08",
+   "reference_number": "GF-1559-215",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-11cd-7bab-a746-11022a1f9bf9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.058,
+       0.15166666666666667,
+       0.148,
+       0.195
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-11cd-7bab-a746-11022a1f9bf9",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.071,
+       0.16416666666666666,
+       0.136,
+       0.18416666666666667
+      ],
+      "region_norm": [
+       0.058,
+       0.15166666666666667,
+       0.148,
+       0.195
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9708,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-11cd-7bab-a746-11022a1f9bf9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.16037,
+       0.055,
+       0.83663,
+       0.13916666666666666
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9885,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-11cd-7bab-a746-11022a1f9bf9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05126,
+       0.17957499999999998,
+       0.94274,
+       0.732925
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-11cd-7bab-a746-11022a1f9bf9",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.773,
+       0.6366666666666667,
+       0.91,
+       0.66
+      ],
+      "region_norm": [
+       0.05126,
+       0.17957499999999998,
+       0.94274,
+       0.732925
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.79,
+    "normalized_value": "2027-01-08",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-11cd-7bab-a746-11022a1f9bf9",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.749,
+       0.6958333333333333,
+       0.91,
+       0.7183333333333334
+      ],
+      "region_norm": [
+       0.05126,
+       0.17957499999999998,
+       0.94274,
+       0.732925
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-11cd-7bab-a746-11022a1f9bf9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05126,
+       0.17957499999999998,
+       0.94274,
+       0.732925
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-11cd-7bab-a746-11022a1f9bf9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05126,
+       0.17957499999999998,
+       0.94274,
+       0.732925
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "04-en-bill-small": {
+  "result": {
+   "document_type": "bill",
+   "subject": "BILL",
+   "sender": "Kaveri Water Supply Board",
+   "recipient_name": "Rohit Verma",
+   "total_amount": 2504,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": 2504,
+   "due_date": "2027-01-28",
+   "reference_number": "SG-4134-147",
+   "requested_action": "Pay the total amount of Rs 2,504 by 28/01/2027."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-15a6-7de7-9cd3-f806eda74be9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05846153846153846,
+       0.15205128205128204,
+       0.1453846153846154,
+       0.1941025641025641
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-15a6-7de7-9cd3-f806eda74be9",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.07115384615384615,
+       0.16506410256410256,
+       0.13653846153846153,
+       0.1842948717948718
+      ],
+      "region_norm": [
+       0.05846153846153846,
+       0.15205128205128204,
+       0.1453846153846154,
+       0.1941025641025641
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9766,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-15a6-7de7-9cd3-f806eda74be9",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.25769230769230766,
+       0.06891025641025642,
+       0.7423076923076923,
+       0.09775641025641026
+      ],
+      "region_norm": [
+       0.245,
+       0.0558974358974359,
+       0.755,
+       0.10275641025641026
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-15a6-7de7-9cd3-f806eda74be9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.04888461538461539,
+       0.19334935897435895,
+       0.9472692307692308,
+       0.7409455128205129
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-15a6-7de7-9cd3-f806eda74be9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.04888461538461539,
+       0.19334935897435895,
+       0.9472692307692308,
+       0.7409455128205129
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-15a6-7de7-9cd3-f806eda74be9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.04888461538461539,
+       0.19334935897435895,
+       0.9472692307692308,
+       0.7409455128205129
+      ]
+     }
+    ]
+   },
+   "due_date": {
+    "confidence": 0.79,
+    "normalized_value": "2027-01-28",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-15a6-7de7-9cd3-f806eda74be9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.04888461538461539,
+       0.19334935897435895,
+       0.9472692307692308,
+       0.7409455128205129
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-15a6-7de7-9cd3-f806eda74be9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.04888461538461539,
+       0.19334935897435895,
+       0.9472692307692308,
+       0.7409455128205129
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.79,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-15a6-7de7-9cd3-f806eda74be9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.04888461538461539,
+       0.19334935897435895,
+       0.9472692307692308,
+       0.7409455128205129
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "05-en-bill-dark": {
+  "result": {
+   "document_type": "bill",
+   "subject": "BILL",
+   "sender": "Kaveri Water Supply Board",
+   "recipient_name": "Kavin Raj",
+   "total_amount": 2212,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-14",
+   "reference_number": "KW-9751-574",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1992-7932-a667-f0886694e12c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.060000000000000005,
+       0.15416666666666667,
+       0.146,
+       0.19416666666666668
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1992-7932-a667-f0886694e12c",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.072,
+       0.165,
+       0.136,
+       0.18333333333333332
+      ],
+      "region_norm": [
+       0.060000000000000005,
+       0.15416666666666667,
+       0.146,
+       0.19416666666666668
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9766,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1992-7932-a667-f0886694e12c",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.259,
+       0.06833333333333333,
+       0.742,
+       0.09833333333333333
+      ],
+      "region_norm": [
+       0.247,
+       0.0575,
+       0.753,
+       0.10333333333333333
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9885,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1992-7932-a667-f0886694e12c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05427,
+       0.20475833333333332,
+       0.9447300000000001,
+       0.7394083333333333
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1992-7932-a667-f0886694e12c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05427,
+       0.20475833333333332,
+       0.9447300000000001,
+       0.7394083333333333
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.79,
+    "normalized_value": "2027-01-14",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1992-7932-a667-f0886694e12c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05427,
+       0.20475833333333332,
+       0.9447300000000001,
+       0.7394083333333333
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1992-7932-a667-f0886694e12c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05427,
+       0.20475833333333332,
+       0.9447300000000001,
+       0.7394083333333333
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1992-7932-a667-f0886694e12c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05427,
+       0.20475833333333332,
+       0.9447300000000001,
+       0.7394083333333333
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "06-en-late-fee-clean": {
+  "result": {
+   "document_type": "bill",
+   "subject": "BILL",
+   "sender": "Pearl City Electric Works",
+   "recipient_name": "Divya Nair",
+   "total_amount": 1583,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": 1583,
+   "due_date": "2027-01-24",
+   "reference_number": "GF-1640-742",
+   "requested_action": "Pay the total amount of Rs 1,583 by 24/01/2027."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1d7d-7040-8d5a-2e334aa3f64e",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.060000000000000005,
+       0.15333333333333332,
+       0.146,
+       0.19416666666666668
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1d7d-7040-8d5a-2e334aa3f64e",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.072,
+       0.165,
+       0.136,
+       0.18333333333333332
+      ],
+      "region_norm": [
+       0.060000000000000005,
+       0.15333333333333332,
+       0.146,
+       0.19416666666666668
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9766,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1d7d-7040-8d5a-2e334aa3f64e",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.278,
+       0.06833333333333333,
+       0.723,
+       0.09833333333333333
+      ],
+      "region_norm": [
+       0.266,
+       0.05833333333333334,
+       0.733,
+       0.10333333333333333
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9877,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1d7d-7040-8d5a-2e334aa3f64e",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.052239999999999995,
+       0.19753333333333334,
+       0.94576,
+       0.7891333333333334
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1d7d-7040-8d5a-2e334aa3f64e",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.774,
+       0.6383333333333333,
+       0.909,
+       0.6591666666666667
+      ],
+      "region_norm": [
+       0.052239999999999995,
+       0.19753333333333334,
+       0.94576,
+       0.7891333333333334
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1d7d-7040-8d5a-2e334aa3f64e",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.774,
+       0.6383333333333333,
+       0.909,
+       0.6591666666666667
+      ],
+      "region_norm": [
+       0.052239999999999995,
+       0.19753333333333334,
+       0.94576,
+       0.7891333333333334
+      ]
+     }
+    ]
+   },
+   "due_date": {
+    "confidence": 0.79,
+    "normalized_value": "2027-01-24",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1d7d-7040-8d5a-2e334aa3f64e",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.751,
+       0.6975,
+       0.909,
+       0.7166666666666667
+      ],
+      "region_norm": [
+       0.052239999999999995,
+       0.19753333333333334,
+       0.94576,
+       0.7891333333333334
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1d7d-7040-8d5a-2e334aa3f64e",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.052239999999999995,
+       0.19753333333333334,
+       0.94576,
+       0.7891333333333334
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.79,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-1d7d-7040-8d5a-2e334aa3f64e",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.052239999999999995,
+       0.19753333333333334,
+       0.94576,
+       0.7891333333333334
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "07-en-overdue-clean": {
+  "result": {
+   "document_type": "bill",
+   "subject": null,
+   "sender": "Mullai Broadband Services",
+   "recipient_name": "Divya Nair",
+   "total_amount": 662,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2026-12-22",
+   "reference_number": "SG-3812-912",
+   "requested_action": "Pay the total amount of Rs 662 by 22/12/2026."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-213d-7db9-9042-c9d22e00c67a",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.060000000000000005,
+       0.15416666666666667,
+       0.146,
+       0.19416666666666668
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 1,
+    "sources": []
+   },
+   "sender": {
+    "confidence": 0.9766,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-213d-7db9-9042-c9d22e00c67a",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.26,
+       0.06833333333333333,
+       0.741,
+       0.09166666666666666
+      ],
+      "region_norm": [
+       0.249,
+       0.05833333333333334,
+       0.75,
+       0.10166666666666667
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9877,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-213d-7db9-9042-c9d22e00c67a",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.302,
+       0.275,
+       0.429,
+       0.2966666666666667
+      ],
+      "region_norm": [
+       0.060000000000000005,
+       0.26416666666666666,
+       0.44,
+       0.30333333333333334
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9942,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-213d-7db9-9042-c9d22e00c67a",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.855,
+       0.6383333333333333,
+       0.908,
+       0.6583333333333333
+      ],
+      "region_norm": [
+       0.0565,
+       0.6275,
+       0.9235,
+       0.6708333333333334
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.79,
+    "normalized_value": "2026-12-22",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-213d-7db9-9042-c9d22e00c67a",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.751,
+       0.6975,
+       0.909,
+       0.7166666666666667
+      ],
+      "region_norm": [
+       0.055510000000000004,
+       0.6858333333333333,
+       0.92149,
+       0.7291666666666666
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-213d-7db9-9042-c9d22e00c67a",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.301,
+       0.23333333333333334,
+       0.467,
+       0.25
+      ],
+      "region_norm": [
+       0.060000000000000005,
+       0.22333333333333333,
+       0.478,
+       0.26166666666666666
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.79,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-213d-7db9-9042-c9d22e00c67a",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.055510000000000004,
+       0.6858333333333333,
+       0.92149,
+       0.7291666666666666
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "08-en-part-paid-clean": {
+  "result": {
+   "document_type": "bill",
+   "subject": null,
+   "sender": "Royal Tailors",
+   "recipient_name": "Asha Menon",
+   "total_amount": 7700,
+   "amount_paid": 1700,
+   "payment_status": "partly_paid",
+   "amount_due": 6000,
+   "due_date": null,
+   "reference_number": "PC-8806-927",
+   "requested_action": "Pay the balance amount of Rs 6,000."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-253b-7177-8330-5a3d24ca3df4",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.060000000000000005,
+       0.15416666666666667,
+       0.146,
+       0.19416666666666668
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 1,
+    "sources": []
+   },
+   "sender": {
+    "confidence": 0.9852,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-253b-7177-8330-5a3d24ca3df4",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.385,
+       0.06916666666666667,
+       0.616,
+       0.09833333333333333
+      ],
+      "region_norm": [
+       0.375,
+       0.05833333333333334,
+       0.625,
+       0.10333333333333333
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9877,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-253b-7177-8330-5a3d24ca3df4",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.3,
+       0.275,
+       0.455,
+       0.2916666666666667
+      ],
+      "region_norm": [
+       0.05638,
+       0.20166666666666666,
+       0.93562,
+       0.3466666666666667
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-253b-7177-8330-5a3d24ca3df4",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05531,
+       0.36416666666666664,
+       0.94169,
+       0.7883333333333333
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-253b-7177-8330-5a3d24ca3df4",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05531,
+       0.36416666666666664,
+       0.94169,
+       0.7883333333333333
+      ]
+     }
+    ]
+   },
+   "payment_status": {
+    "confidence": 0.998,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-253b-7177-8330-5a3d24ca3df4",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05531,
+       0.36416666666666664,
+       0.94169,
+       0.7883333333333333
+      ]
+     }
+    ]
+   },
+   "amount_due": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-253b-7177-8330-5a3d24ca3df4",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05531,
+       0.36416666666666664,
+       0.94169,
+       0.7883333333333333
+      ]
+     }
+    ]
+   },
+   "due_date": {
+    "confidence": 1,
+    "sources": []
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-253b-7177-8330-5a3d24ca3df4",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.302,
+       0.23333333333333334,
+       0.465,
+       0.25
+      ],
+      "region_norm": [
+       0.05638,
+       0.20166666666666666,
+       0.93562,
+       0.3466666666666667
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.79,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-253b-7177-8330-5a3d24ca3df4",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05531,
+       0.36416666666666664,
+       0.94169,
+       0.7883333333333333
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "09-en-paid-creased": {
+  "result": {
+   "document_type": "bill",
+   "subject": null,
+   "sender": "City Hardware Stores",
+   "recipient_name": "Kavin Raj",
+   "total_amount": 5700,
+   "amount_paid": null,
+   "payment_status": "paid",
+   "amount_due": null,
+   "due_date": null,
+   "reference_number": "MB-4107-583",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-292c-7643-a026-556391048593",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.072,
+       0.17166666666666666,
+       0.136,
+       0.18333333333333332
+      ],
+      "region_norm": [
+       0.060000000000000005,
+       0.15333333333333332,
+       0.147,
+       0.19416666666666668
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 1,
+    "sources": []
+   },
+   "sender": {
+    "confidence": 0.98,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-292c-7643-a026-556391048593",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.31,
+       0.06833333333333333,
+       0.69,
+       0.09833333333333333
+      ],
+      "region_norm": [
+       0.3,
+       0.059166666666666666,
+       0.7,
+       0.10416666666666667
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9885,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-292c-7643-a026-556391048593",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.302,
+       0.275,
+       0.418,
+       0.2966666666666667
+      ],
+      "region_norm": [
+       0,
+       0.16353333333333334,
+       0.95139,
+       0.9931333333333333
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-292c-7643-a026-556391048593",
+      "filename": "page.jpg",
+      "region_norm": [
+       0,
+       0.16353333333333334,
+       0.95139,
+       0.9931333333333333
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.999,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-292c-7643-a026-556391048593",
+      "filename": "page.jpg"
+     }
+    ]
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 1,
+    "sources": []
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-292c-7643-a026-556391048593",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.302,
+       0.23333333333333334,
+       0.468,
+       0.25
+      ],
+      "region_norm": [
+       0,
+       0.16353333333333334,
+       0.95139,
+       0.9931333333333333
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 1,
+    "sources": []
+   }
+  }
+ },
+ "10-en-part-paid-handwritten-tilted": {
+  "result": {
+   "document_type": "bill",
+   "subject": null,
+   "sender": "Anbu Furniture Mart",
+   "recipient_name": "Asha Menon",
+   "total_amount": 4500,
+   "amount_paid": 2300,
+   "payment_status": "partly_paid",
+   "amount_due": null,
+   "due_date": null,
+   "reference_number": "SG-4557-859",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-2d10-7ca8-8355-ad7c57dade75",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.11988436632747455,
+       0.14890686661404892,
+       0.1983395004625347,
+       0.19205603788476716
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 1,
+    "sources": []
+   },
+   "sender": {
+    "confidence": 0.9807,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-2d10-7ca8-8355-ad7c57dade75",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.3635522664199815,
+       0.08366219415943173,
+       0.7012025901942646,
+       0.1239147592738753
+      ],
+      "region_norm": [
+       0.3511517113783534,
+       0.07234806629834253,
+       0.7117530064754857,
+       0.13522888713496448
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9876,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-2d10-7ca8-8355-ad7c57dade75",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.0842368177613321,
+       0.1662707182320442,
+       0.9277890841813136,
+       0.670351223362273
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9931,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-2d10-7ca8-8355-ad7c57dade75",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.0842368177613321,
+       0.1662707182320442,
+       0.9277890841813136,
+       0.670351223362273
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 0.9931,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-2d10-7ca8-8355-ad7c57dade75",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.0842368177613321,
+       0.1662707182320442,
+       0.9277890841813136,
+       0.670351223362273
+      ]
+     }
+    ]
+   },
+   "payment_status": {
+    "confidence": 0.998,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-2d10-7ca8-8355-ad7c57dade75",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.0842368177613321,
+       0.1662707182320442,
+       0.9277890841813136,
+       0.670351223362273
+      ]
+     }
+    ]
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 1,
+    "sources": []
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-2d10-7ca8-8355-ad7c57dade75",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.0842368177613321,
+       0.1662707182320442,
+       0.9277890841813136,
+       0.670351223362273
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 1,
+    "sources": []
+   }
+  }
+ },
+ "11-en-part-paid-handwritten-dark": {
+  "result": {
+   "document_type": "bill",
+   "subject": null,
+   "sender": "Royal Tailors",
+   "recipient_name": "Asha Menon",
+   "total_amount": 3600,
+   "amount_paid": 3000,
+   "payment_status": "partly_paid",
+   "amount_due": null,
+   "due_date": null,
+   "reference_number": "SG-3040-624",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-3113-7c04-9535-fb8a40e85c10",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05529,
+       0.159975,
+       0.94371,
+       0.6725249999999999
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 1,
+    "sources": []
+   },
+   "sender": {
+    "confidence": 0.9852,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-3113-7c04-9535-fb8a40e85c10",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.385,
+       0.06916666666666667,
+       0.616,
+       0.09833333333333333
+      ],
+      "region_norm": [
+       0.373,
+       0.0575,
+       0.625,
+       0.10416666666666667
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9877,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-3113-7c04-9535-fb8a40e85c10",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05529,
+       0.159975,
+       0.94371,
+       0.6725249999999999
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-3113-7c04-9535-fb8a40e85c10",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05529,
+       0.159975,
+       0.94371,
+       0.6725249999999999
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-3113-7c04-9535-fb8a40e85c10",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.674,
+       0.1625,
+       0.783,
+       0.18583333333333332
+      ],
+      "region_norm": [
+       0.554,
+       0.14666666666666667,
+       0.791,
+       0.19416666666666668
+      ]
+     }
+    ]
+   },
+   "payment_status": {
+    "confidence": 0.998,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-3113-7c04-9535-fb8a40e85c10",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.554,
+       0.14666666666666667,
+       0.791,
+       0.19416666666666668
+      ]
+     }
+    ]
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 1,
+    "sources": []
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-3113-7c04-9535-fb8a40e85c10",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05529,
+       0.159975,
+       0.94371,
+       0.6725249999999999
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 1,
+    "sources": []
+   }
+  }
+ },
+ "12-en-paid-handwritten-creased": {
+  "result": {
+   "document_type": "bill",
+   "subject": null,
+   "sender": "Anbu Furniture Mart",
+   "recipient_name": "Asha Menon",
+   "total_amount": 5000,
+   "amount_paid": null,
+   "payment_status": "paid",
+   "amount_due": null,
+   "due_date": null,
+   "reference_number": "GF-2296-436",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-34fc-7721-a852-a06c5d71f6fc",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.060000000000000005,
+       0.15333333333333332,
+       0.147,
+       0.19416666666666668
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 1,
+    "sources": []
+   },
+   "sender": {
+    "confidence": 0.9807,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-34fc-7721-a852-a06c5d71f6fc",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.318,
+       0.06916666666666667,
+       0.682,
+       0.09166666666666666
+      ],
+      "region_norm": [
+       0.306,
+       0.05833333333333334,
+       0.6920000000000001,
+       0.10250000000000001
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9877,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-34fc-7721-a852-a06c5d71f6fc",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.3,
+       0.27416666666666667,
+       0.47,
+       0.29833333333333334
+      ],
+      "region_norm": [
+       0,
+       0.187975,
+       0.9462900000000001,
+       0.989525
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-34fc-7721-a852-a06c5d71f6fc",
+      "filename": "page.jpg",
+      "region_norm": [
+       0,
+       0.187975,
+       0.9462900000000001,
+       0.989525
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.999,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-34fc-7721-a852-a06c5d71f6fc",
+      "filename": "page.jpg"
+     }
+    ]
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 1,
+    "sources": []
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-34fc-7721-a852-a06c5d71f6fc",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.301,
+       0.22833333333333333,
+       0.522,
+       0.25666666666666665
+      ],
+      "region_norm": [
+       0,
+       0.187975,
+       0.9462900000000001,
+       0.989525
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 1,
+    "sources": []
+   }
+  }
+ },
+ "13-en-no-date-handwritten-clean": {
+  "result": {
+   "document_type": "bill",
+   "subject": null,
+   "sender": "City Hardware Stores",
+   "recipient_name": "Rohit Verma",
+   "total_amount": 5700,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": null,
+   "reference_number": "SG-7735-117",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-38d1-77ec-a619-9ec52d6b56b1",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.059000000000000004,
+       0.15333333333333332,
+       0.148,
+       0.195
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 1,
+    "sources": []
+   },
+   "sender": {
+    "confidence": 0.98,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-38d1-77ec-a619-9ec52d6b56b1",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.31,
+       0.06833333333333333,
+       0.69,
+       0.09833333333333333
+      ],
+      "region_norm": [
+       0.299,
+       0.05833333333333334,
+       0.7,
+       0.10416666666666667
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-38d1-77ec-a619-9ec52d6b56b1",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05425,
+       0.17916666666666667,
+       0.94675,
+       0.6675
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-38d1-77ec-a619-9ec52d6b56b1",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05425,
+       0.17916666666666667,
+       0.94675,
+       0.6675
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 1,
+    "sources": []
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-38d1-77ec-a619-9ec52d6b56b1",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05425,
+       0.17916666666666667,
+       0.94675,
+       0.6675
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 1,
+    "sources": []
+   }
+  }
+ },
+ "14-en-no-date-handwritten-small": {
+  "result": {
+   "document_type": "bill",
+   "subject": null,
+   "sender": "Lotus Cloth House",
+   "recipient_name": "Kavin Raj",
+   "total_amount": 5200,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": null,
+   "reference_number": "PC-2109-511",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-3cc0-7f2b-b438-b25c3b22be51",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05846153846153846,
+       0.15205128205128204,
+       0.1453846153846154,
+       0.1941025641025641
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 1,
+    "sources": []
+   },
+   "sender": {
+    "confidence": 0.9822,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-3cc0-7f2b-b438-b25c3b22be51",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.3346153846153846,
+       0.06891025641025642,
+       0.6673076923076923,
+       0.09134615384615384
+      ],
+      "region_norm": [
+       0.32,
+       0.0575,
+       0.6761538461538461,
+       0.10115384615384616
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9885,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-3cc0-7f2b-b438-b25c3b22be51",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05280769230769231,
+       0.18730769230769231,
+       0.9433461538461538,
+       0.6732692307692307
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-3cc0-7f2b-b438-b25c3b22be51",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05280769230769231,
+       0.18730769230769231,
+       0.9433461538461538,
+       0.6732692307692307
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 1,
+    "sources": []
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-3cc0-7f2b-b438-b25c3b22be51",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05280769230769231,
+       0.18730769230769231,
+       0.9433461538461538,
+       0.6732692307692307
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 1,
+    "sources": []
+   }
+  }
+ },
+ "15-en-notice-clean": {
+  "result": {
+   "document_type": "notice",
+   "subject": "Documents not submitted",
+   "sender": "Neythal Public School",
+   "recipient_name": "Divya Nair",
+   "total_amount": null,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-04",
+   "reference_number": "SG-1152-547",
+   "requested_action": "Please send a written reply explaining the delay on or before 04/01/2027."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.987,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4077-74ab-95be-04f31969676a",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05845,
+       0.3466666666666667,
+       0.6245499999999999,
+       0.38666666666666666
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.978,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4077-74ab-95be-04f31969676a",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.216,
+       0.35583333333333333,
+       0.615,
+       0.37583333333333335
+      ],
+      "region_norm": [
+       0.05845,
+       0.3466666666666667,
+       0.6245499999999999,
+       0.38666666666666666
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9726,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4077-74ab-95be-04f31969676a",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.287,
+       0.0675,
+       0.713,
+       0.09833333333333333
+      ],
+      "region_norm": [
+       0.276,
+       0.0575,
+       0.722,
+       0.10416666666666667
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9877,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4077-74ab-95be-04f31969676a",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.071,
+       0.27666666666666667,
+       0.193,
+       0.2925
+      ],
+      "region_norm": [
+       0.058,
+       0.23416666666666666,
+       0.20400000000000001,
+       0.3041666666666667
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 1,
+    "sources": []
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.79,
+    "normalized_value": "2027-01-04",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4077-74ab-95be-04f31969676a",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05826,
+       0.535,
+       0.64374,
+       0.615
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4077-74ab-95be-04f31969676a",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.125,
+       0.17666666666666667,
+       0.269,
+       0.19583333333333333
+      ],
+      "region_norm": [
+       0.060000000000000005,
+       0.16666666666666666,
+       0.277,
+       0.20416666666666666
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.6262,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4077-74ab-95be-04f31969676a",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05826,
+       0.535,
+       0.64374,
+       0.615
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "16-en-notice-creased": {
+  "result": {
+   "document_type": "notice",
+   "subject": "Documents not submitted",
+   "sender": "Neythal Public School",
+   "recipient_name": "Asha Menon",
+   "total_amount": null,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-17",
+   "reference_number": "KW-6020-517",
+   "requested_action": "Please send a written reply explaining the delay on or before 17 January 2027."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.987,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-449b-7549-a408-4c3fa41916cb",
+      "filename": "page.jpg",
+      "region_norm": [
+       0,
+       0,
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9741,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-449b-7549-a408-4c3fa41916cb",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.216,
+       0.35583333333333333,
+       0.615,
+       0.37583333333333335
+      ],
+      "region_norm": [
+       0,
+       0,
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9758,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-449b-7549-a408-4c3fa41916cb",
+      "filename": "page.jpg",
+      "region_norm": [
+       0,
+       0,
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9855,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-449b-7549-a408-4c3fa41916cb",
+      "filename": "page.jpg",
+      "region_norm": [
+       0,
+       0,
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 1,
+    "sources": []
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.79,
+    "normalized_value": "2027-01-17",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-449b-7549-a408-4c3fa41916cb",
+      "filename": "page.jpg",
+      "region_norm": [
+       0,
+       0,
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9845,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-449b-7549-a408-4c3fa41916cb",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.125,
+       0.17666666666666667,
+       0.286,
+       0.19583333333333333
+      ],
+      "region_norm": [
+       0,
+       0,
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.5517,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-449b-7549-a408-4c3fa41916cb",
+      "filename": "page.jpg",
+      "region_norm": [
+       0,
+       0,
+       1,
+       1
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "17-en-info-clean": {
+  "result": {
+   "document_type": "letter",
+   "subject": "New library hours",
+   "sender": "Neythal Public School",
+   "recipient_name": "Rohit Verma",
+   "total_amount": null,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": null,
+   "reference_number": "PC-7937-192",
+   "requested_action": "You do not need to do anything."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9987,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4874-7c9b-b004-7650602b1a63",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.276,
+       0.0575,
+       0.722,
+       0.10416666666666667
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9822,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4874-7c9b-b004-7650602b1a63",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.204,
+       0.35583333333333333,
+       0.483,
+       0.38
+      ],
+      "region_norm": [
+       0.059000000000000004,
+       0.3458333333333333,
+       0.494,
+       0.3875
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9726,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4874-7c9b-b004-7650602b1a63",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.287,
+       0.0675,
+       0.713,
+       0.09833333333333333
+      ],
+      "region_norm": [
+       0.276,
+       0.0575,
+       0.722,
+       0.10416666666666667
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4874-7c9b-b004-7650602b1a63",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.071,
+       0.275,
+       0.216,
+       0.2916666666666667
+      ],
+      "region_norm": [
+       0.059000000000000004,
+       0.23333333333333334,
+       0.226,
+       0.30333333333333334
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 1,
+    "sources": []
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 1,
+    "sources": []
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4874-7c9b-b004-7650602b1a63",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.125,
+       0.17666666666666667,
+       0.27,
+       0.19583333333333333
+      ],
+      "region_norm": [
+       0.060000000000000005,
+       0.16666666666666666,
+       0.28,
+       0.20416666666666666
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.9697,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4874-7c9b-b004-7650602b1a63",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.07,
+       0.545,
+       0.442,
+       0.5666666666666667
+      ],
+      "region_norm": [
+       0.059000000000000004,
+       0.535,
+       0.457,
+       0.575
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "18-en-trick-clean": {
+  "result": {
+   "document_type": "notice",
+   "subject": "Documents not submitted",
+   "sender": "Palai Institute of Technology",
+   "recipient_name": "Kavin Raj",
+   "total_amount": null,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-14",
+   "reference_number": "MB-9393-408",
+   "requested_action": "Please send a written reply explaining the delay on or before 14/01/2027."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.987,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4c6f-7a3d-974c-725a0bcf5d9d",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05845,
+       0.3466666666666667,
+       0.6245499999999999,
+       0.38666666666666666
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.978,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4c6f-7a3d-974c-725a0bcf5d9d",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.216,
+       0.35583333333333333,
+       0.615,
+       0.37583333333333335
+      ],
+      "region_norm": [
+       0.05845,
+       0.3466666666666667,
+       0.6245499999999999,
+       0.38666666666666666
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.974,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4c6f-7a3d-974c-725a0bcf5d9d",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.221,
+       0.0675,
+       0.781,
+       0.09833333333333333
+      ],
+      "region_norm": [
+       0.20929999999999999,
+       0.0575,
+       0.7907000000000001,
+       0.10500000000000001
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9885,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4c6f-7a3d-974c-725a0bcf5d9d",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.071,
+       0.27666666666666667,
+       0.18,
+       0.2966666666666667
+      ],
+      "region_norm": [
+       0.059000000000000004,
+       0.23416666666666666,
+       0.192,
+       0.3041666666666667
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 1,
+    "sources": []
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.9851,
+    "normalized_value": "2027-01-14",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4c6f-7a3d-974c-725a0bcf5d9d",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05724,
+       0.535,
+       0.64476,
+       0.615
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4c6f-7a3d-974c-725a0bcf5d9d",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.124,
+       0.17583333333333334,
+       0.287,
+       0.19583333333333333
+      ],
+      "region_norm": [
+       0.061000000000000006,
+       0.16583333333333333,
+       0.297,
+       0.20333333333333334
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.7205,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-4c6f-7a3d-974c-725a0bcf5d9d",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05724,
+       0.535,
+       0.64476,
+       0.615
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "19-ta-bill-clean": {
+  "result": {
+   "document_type": "bill",
+   "subject": "கட்டண ரசீது",
+   "sender": "குறிஞ்சி எரிவாயு நிறுவனம்",
+   "recipient_name": "மீனா",
+   "total_amount": 2258,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-22",
+   "reference_number": "PC-3278-164",
+   "requested_action": "Pay the total amount by the due date."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.999,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5062-76b8-b605-51e0cd07a50e",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.061000000000000006,
+       0.1525,
+       0.302,
+       0.19666666666666668
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5062-76b8-b605-51e0cd07a50e",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.061000000000000006,
+       0.1525,
+       0.302,
+       0.19666666666666668
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9656,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5062-76b8-b605-51e0cd07a50e",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.198,
+       0.06333333333333334,
+       0.802,
+       0.09916666666666667
+      ],
+      "region_norm": [
+       0.18484,
+       0.05333333333333334,
+       0.8131600000000001,
+       0.10666666666666667
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9899,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5062-76b8-b605-51e0cd07a50e",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.303,
+       0.2708333333333333,
+       0.38,
+       0.2916666666666667
+      ],
+      "region_norm": [
+       0.060000000000000005,
+       0.2625,
+       0.392,
+       0.305
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9916,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5062-76b8-b605-51e0cd07a50e",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.0555,
+       0.6275,
+       0.9225,
+       0.6733333333333333
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.9871,
+    "normalized_value": "2027-01-22",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5062-76b8-b605-51e0cd07a50e",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.736,
+       0.6975,
+       0.909,
+       0.72
+      ],
+      "region_norm": [
+       0.055470000000000005,
+       0.6841666666666667,
+       0.9255300000000001,
+       0.7308333333333333
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9791,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5062-76b8-b605-51e0cd07a50e",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.060000000000000005,
+       0.2225,
+       0.47100000000000003,
+       0.26333333333333336
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.79,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5062-76b8-b605-51e0cd07a50e",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.055470000000000005,
+       0.6841666666666667,
+       0.9255300000000001,
+       0.7308333333333333
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "20-ta-bill-tilted": {
+  "result": {
+   "document_type": "bill",
+   "subject": "கட்டண ரசீது",
+   "sender": "காவிரி குடிநீர் வாரியம்",
+   "recipient_name": "மீனா",
+   "total_amount": 939,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": 939,
+   "due_date": "2027-01-11",
+   "reference_number": "SG-4350-329",
+   "requested_action": "Pay the total amount of 939 rupees by 11/01/2027."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.999,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-542a-7760-9a24-624827bde6d6",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.11895929694727105,
+       0.14890686661404892,
+       0.34450046253469013,
+       0.2023164956590371
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-542a-7760-9a24-624827bde6d6",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.11895929694727105,
+       0.14890686661404892,
+       0.34450046253469013,
+       0.2023164956590371
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.978,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-542a-7760-9a24-624827bde6d6",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.28824699352451433,
+       0.06761247040252565,
+       0.7755827937095282,
+       0.13917521704814523
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9869,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-542a-7760-9a24-624827bde6d6",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.3348751156336725,
+       0.27308602999210735,
+       0.4070305272895467,
+       0.2959747434885556
+      ],
+      "region_norm": [
+       0.1106336725254394,
+       0.25545777426992894,
+       0.4194310823311748,
+       0.308078137332281
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9916,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-542a-7760-9a24-624827bde6d6",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.07725254394079556,
+       0.5956314127861089,
+       0.8783441258094357,
+       0.686136543014996
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 0.9916,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-542a-7760-9a24-624827bde6d6",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.07725254394079556,
+       0.5956314127861089,
+       0.8783441258094357,
+       0.686136543014996
+      ]
+     }
+    ]
+   },
+   "due_date": {
+    "confidence": 0.9729,
+    "normalized_value": "2027-01-11",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-542a-7760-9a24-624827bde6d6",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.07263644773358002,
+       0.6508800315706393,
+       0.8727844588344126,
+       0.7405958958168903
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.974,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-542a-7760-9a24-624827bde6d6",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.11433395004625346,
+       0.21520520915548538,
+       0.4952867715078631,
+       0.27256116811365433
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.4305,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-542a-7760-9a24-624827bde6d6",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.07263644773358002,
+       0.6508800315706393,
+       0.8727844588344126,
+       0.7405958958168903
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "21-ta-bill-small": {
+  "result": {
+   "document_type": "bill",
+   "subject": "கட்டண ரசீது",
+   "sender": "குறிஞ்சி எரிவாயு நிறுவனம்",
+   "recipient_name": "கவின் ராஜ்",
+   "total_amount": 2435,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-05",
+   "reference_number": "PC-1078-180",
+   "requested_action": "Pay the total amount by the due date."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.999,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-57f7-797f-beef-cc54a0915cac",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05846153846153846,
+       0.15044871794871795,
+       0.30115384615384616,
+       0.1957051282051282
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9825,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-57f7-797f-beef-cc54a0915cac",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05846153846153846,
+       0.15044871794871795,
+       0.30115384615384616,
+       0.1957051282051282
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9657,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-57f7-797f-beef-cc54a0915cac",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.19807692307692307,
+       0.0641025641025641,
+       0.801923076923077,
+       0.09935897435897435
+      ],
+      "region_norm": [
+       0.18421153846153845,
+       0.051089743589743594,
+       0.8138653846153846,
+       0.10596153846153847
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9792,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-57f7-797f-beef-cc54a0915cac",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.3019230769230769,
+       0.2708333333333333,
+       0.4673076923076923,
+       0.296474358974359
+      ],
+      "region_norm": [
+       0.050846153846153846,
+       0.1841025641025641,
+       0.9453076923076923,
+       0.6123717948717948
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9918,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-57f7-797f-beef-cc54a0915cac",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05301923076923078,
+       0.6264102564102564,
+       0.9219807692307692,
+       0.6732692307692307
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.9877,
+    "normalized_value": "2027-01-05",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-57f7-797f-beef-cc54a0915cac",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.7346153846153847,
+       0.6971153846153846,
+       0.9096153846153846,
+       0.719551282051282
+      ],
+      "region_norm": [
+       0.053000000000000005,
+       0.6825,
+       0.9239230769230768,
+       0.7309615384615384
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9841,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-57f7-797f-beef-cc54a0915cac",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.050846153846153846,
+       0.1841025641025641,
+       0.9453076923076923,
+       0.6123717948717948
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.79,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-57f7-797f-beef-cc54a0915cac",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.053000000000000005,
+       0.6825,
+       0.9239230769230768,
+       0.7309615384615384
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "22-ta-part-paid-clean": {
+  "result": {
+   "document_type": "bill",
+   "subject": "கட்டண ரசீது",
+   "sender": "தாமரை துணிக்கடை",
+   "recipient_name": "மீனா",
+   "total_amount": 5700,
+   "amount_paid": 3200,
+   "payment_status": "partly_paid",
+   "amount_due": 2500,
+   "due_date": null,
+   "reference_number": "GF-3299-389",
+   "requested_action": "Pay the remaining balance of 2,500 rupees."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.999,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5bef-760a-8414-352e472cda9b",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.061000000000000006,
+       0.1525,
+       0.302,
+       0.19583333333333333
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5bef-760a-8414-352e472cda9b",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.061000000000000006,
+       0.1525,
+       0.302,
+       0.19583333333333333
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.975,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5bef-760a-8414-352e472cda9b",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.257,
+       0.05583333333333334,
+       0.738,
+       0.13833333333333334
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.992,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5bef-760a-8414-352e472cda9b",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.053270000000000005,
+       0.21353333333333332,
+       0.48701,
+       0.3521583333333333
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5bef-760a-8414-352e472cda9b",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.055279999999999996,
+       0.36,
+       0.94472,
+       0.7933333333333333
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5bef-760a-8414-352e472cda9b",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.055279999999999996,
+       0.36,
+       0.94472,
+       0.7933333333333333
+      ]
+     }
+    ]
+   },
+   "payment_status": {
+    "confidence": 0.998,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5bef-760a-8414-352e472cda9b",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.055279999999999996,
+       0.36,
+       0.94472,
+       0.7933333333333333
+      ]
+     }
+    ]
+   },
+   "amount_due": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5bef-760a-8414-352e472cda9b",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.055279999999999996,
+       0.36,
+       0.94472,
+       0.7933333333333333
+      ]
+     }
+    ]
+   },
+   "due_date": {
+    "confidence": 1,
+    "sources": []
+   },
+   "reference_number": {
+    "confidence": 0.9846,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5bef-760a-8414-352e472cda9b",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.053270000000000005,
+       0.21353333333333332,
+       0.48701,
+       0.3521583333333333
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.79,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-5bef-760a-8414-352e472cda9b",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.055279999999999996,
+       0.36,
+       0.94472,
+       0.7933333333333333
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "23-ta-notice-clean": {
+  "result": {
+   "document_type": "notice",
+   "subject": "சான்றிதழ் சமர்ப்பிக்கப்படவில்லை",
+   "sender": "நெய்தல் அரசு மேல்நிலைப் பள்ளி",
+   "recipient_name": "கவின் ராஜ்",
+   "total_amount": null,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-21",
+   "reference_number": "MB-7994-834",
+   "requested_action": "Provide the reason for the delay in submitting the transfer certificate in writing by 21/01/2027."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9987,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-600a-7ecf-9e12-cb0297c5d64c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05599,
+       0.34249999999999997,
+       0.87301,
+       0.38916666666666666
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9651,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-600a-7ecf-9e12-cb0297c5d64c",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.258,
+       0.3525,
+       0.86,
+       0.38083333333333336
+      ],
+      "region_norm": [
+       0.05599,
+       0.34249999999999997,
+       0.87301,
+       0.38916666666666666
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9544,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-600a-7ecf-9e12-cb0297c5d64c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.0379076,
+       0.02219166666666667,
+       0.9612524,
+       0.22372500000000003
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9877,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-600a-7ecf-9e12-cb0297c5d64c",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.072,
+       0.2725,
+       0.224,
+       0.2966666666666667
+      ],
+      "region_norm": [
+       0.059000000000000004,
+       0.23083333333333333,
+       0.23600000000000002,
+       0.30583333333333335
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 1,
+    "sources": []
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.9877,
+    "normalized_value": "2027-01-21",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-600a-7ecf-9e12-cb0297c5d64c",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.071,
+       0.5458333333333333,
+       0.206,
+       0.5641666666666667
+      ],
+      "region_norm": [
+       0.05439,
+       0.4925,
+       0.72861,
+       0.575
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9824,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-600a-7ecf-9e12-cb0297c5d64c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.0379076,
+       0.02219166666666667,
+       0.9612524,
+       0.22372500000000003
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.7201,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-600a-7ecf-9e12-cb0297c5d64c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05439,
+       0.4925,
+       0.72861,
+       0.575
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "24-ta-notice-dark": {
+  "result": {
+   "document_type": "notice",
+   "subject": "சான்றிதழ் சமர்ப்பிக்கப்படவில்லை",
+   "sender": "நெய்தல் அரசு மேல்நிலைப் பள்ளி",
+   "recipient_name": "மீனா",
+   "total_amount": null,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-13",
+   "reference_number": "MB-4641-308",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9987,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-63d2-7ea6-8832-dc6b76f07c5d",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05599,
+       0.34249999999999997,
+       0.87301,
+       0.38916666666666666
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9638,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-63d2-7ea6-8832-dc6b76f07c5d",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.258,
+       0.3525,
+       0.861,
+       0.38083333333333336
+      ],
+      "region_norm": [
+       0.05599,
+       0.34249999999999997,
+       0.87301,
+       0.38916666666666666
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9604,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-63d2-7ea6-8832-dc6b76f07c5d",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.0625313,
+       0.010575000000000001,
+       0.9355187,
+       0.14981666666666668
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-63d2-7ea6-8832-dc6b76f07c5d",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.059000000000000004,
+       0.23083333333333333,
+       0.193,
+       0.30333333333333334
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 1,
+    "sources": []
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.9877,
+    "normalized_value": "2027-01-13",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-63d2-7ea6-8832-dc6b76f07c5d",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.073,
+       0.5458333333333333,
+       0.206,
+       0.5641666666666667
+      ],
+      "region_norm": [
+       0.05641,
+       0.4925,
+       0.72859,
+       0.575
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-63d2-7ea6-8832-dc6b76f07c5d",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.060000000000000005,
+       0.165,
+       0.313,
+       0.2025
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-63d2-7ea6-8832-dc6b76f07c5d",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05641,
+       0.4925,
+       0.72859,
+       0.575
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "25-hi-bill-clean": {
+  "result": {
+   "document_type": "bill",
+   "subject": "बिल",
+   "sender": "सूर्या विद्युत केंद्र",
+   "recipient_name": "रोहित वर्मा",
+   "total_amount": 1802,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-24",
+   "reference_number": "GF-3775-857",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.999,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6788-7bbe-9cff-3fd27e667298",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.059000000000000004,
+       0.14833333333333332,
+       0.132,
+       0.19333333333333333
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9942,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6788-7bbe-9cff-3fd27e667298",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.069,
+       0.1575,
+       0.123,
+       0.18333333333333332
+      ],
+      "region_norm": [
+       0.059000000000000004,
+       0.14833333333333332,
+       0.132,
+       0.19333333333333333
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9698,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6788-7bbe-9cff-3fd27e667298",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.361,
+       0.04833333333333334,
+       0.639,
+       0.1075
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9796,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6788-7bbe-9cff-3fd27e667298",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.059000000000000004,
+       0.25916666666666666,
+       0.426,
+       0.30333333333333334
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9923,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6788-7bbe-9cff-3fd27e667298",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.826,
+       0.6383333333333333,
+       0.908,
+       0.6616666666666666
+      ],
+      "region_norm": [
+       0.05448,
+       0.625,
+       0.92352,
+       0.6725
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 0,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6788-7bbe-9cff-3fd27e667298",
+      "filename": "page.jpg"
+     }
+    ]
+   },
+   "due_date": {
+    "confidence": 0.9877,
+    "normalized_value": "2027-01-24",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6788-7bbe-9cff-3fd27e667298",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.736,
+       0.6975,
+       0.909,
+       0.72
+      ],
+      "region_norm": [
+       0.0555,
+       0.6833333333333333,
+       0.9225,
+       0.73
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9817,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6788-7bbe-9cff-3fd27e667298",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.059000000000000004,
+       0.22166666666666665,
+       0.47000000000000003,
+       0.26166666666666666
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6788-7bbe-9cff-3fd27e667298",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05448,
+       0.625,
+       0.92352,
+       0.6725
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "26-hi-bill-tilted": {
+  "result": {
+   "document_type": "bill",
+   "subject": "बिल",
+   "sender": "गंगा जल आपूर्ति बोर्ड",
+   "recipient_name": "रोहित वर्मा",
+   "total_amount": 1816,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": 1816,
+   "due_date": "2027-01-12",
+   "reference_number": "SG-6184-661",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.999,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6b88-7e4b-8ccf-f00e4d6364b9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.11803422756706752,
+       0.1433820047355959,
+       0.1872386679000925,
+       0.19047750591949486
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9897,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6b88-7e4b-8ccf-f00e4d6364b9",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.12858464384828863,
+       0.15311760063141278,
+       0.17761332099907493,
+       0.17995264404104183
+      ],
+      "region_norm": [
+       0.11803422756706752,
+       0.1433820047355959,
+       0.1872386679000925,
+       0.19047750591949486
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9793,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6b88-7e4b-8ccf-f00e4d6364b9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.37335337650323774,
+       0.0668232044198895,
+       0.6941766882516188,
+       0.1336503551696922
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9758,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6b88-7e4b-8ccf-f00e4d6364b9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.10878353376503237,
+       0.2530899763220205,
+       0.44995837187789084,
+       0.30965666929755326
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9912,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6b88-7e4b-8ccf-f00e4d6364b9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.07814986123959297,
+       0.5940528808208366,
+       0.8820721554116558,
+       0.6869258089976322
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 0.9912,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6b88-7e4b-8ccf-f00e4d6364b9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.07814986123959297,
+       0.5940528808208366,
+       0.8820721554116558,
+       0.6869258089976322
+      ]
+     }
+    ]
+   },
+   "due_date": {
+    "confidence": 0.9828,
+    "normalized_value": "2027-01-12",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6b88-7e4b-8ccf-f00e4d6364b9",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.7039777983348752,
+       0.7000789265982637,
+       0.8621646623496763,
+       0.7269139700078927
+      ],
+      "region_norm": [
+       0.07446808510638299,
+       0.649301499605367,
+       0.8765032377428307,
+       0.7405958958168903
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9709,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6b88-7e4b-8ccf-f00e4d6364b9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.11340888066604995,
+       0.2120481452249408,
+       0.4934366327474561,
+       0.27256116811365433
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6b88-7e4b-8ccf-f00e4d6364b9",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.07814986123959297,
+       0.5940528808208366,
+       0.8820721554116558,
+       0.6869258089976322
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "27-hi-bill-small": {
+  "result": {
+   "document_type": "bill",
+   "subject": "बिल",
+   "sender": "गंगा जल आपूर्ति बोर्ड",
+   "recipient_name": "आशा",
+   "total_amount": 747,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-05",
+   "reference_number": "PC-8916-452",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.999,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6f76-70ce-b4df-82ae62ce0129",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.056538461538461544,
+       0.14724358974358973,
+       0.13192307692307692,
+       0.1941025641025641
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9915,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6f76-70ce-b4df-82ae62ce0129",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.06923076923076923,
+       0.15705128205128205,
+       0.12307692307692308,
+       0.1842948717948718
+      ],
+      "region_norm": [
+       0.056538461538461544,
+       0.14724358974358973,
+       0.13192307692307692,
+       0.1941025641025641
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9793,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6f76-70ce-b4df-82ae62ce0129",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.32576923076923076,
+       0.04628205128205128,
+       0.6703846153846154,
+       0.10435897435897436
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9929,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6f76-70ce-b4df-82ae62ce0129",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.050846153846153846,
+       0.175625,
+       0.9453076923076923,
+       0.7330288461538461
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9929,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6f76-70ce-b4df-82ae62ce0129",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.050846153846153846,
+       0.175625,
+       0.9453076923076923,
+       0.7330288461538461
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 0,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6f76-70ce-b4df-82ae62ce0129",
+      "filename": "page.jpg"
+     }
+    ]
+   },
+   "due_date": {
+    "confidence": 0.985,
+    "normalized_value": "2027-01-05",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6f76-70ce-b4df-82ae62ce0129",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.050846153846153846,
+       0.175625,
+       0.9453076923076923,
+       0.7330288461538461
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.984,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6f76-70ce-b4df-82ae62ce0129",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.050846153846153846,
+       0.175625,
+       0.9453076923076923,
+       0.7330288461538461
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-6f76-70ce-b4df-82ae62ce0129",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.050846153846153846,
+       0.175625,
+       0.9453076923076923,
+       0.7330288461538461
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "28-hi-part-paid-clean": {
+  "result": {
+   "document_type": "bill",
+   "subject": "बिल",
+   "sender": "कमल वस्त्र भंडार",
+   "recipient_name": "आशा",
+   "total_amount": 4900,
+   "amount_paid": 2400,
+   "payment_status": "partly_paid",
+   "amount_due": 2500,
+   "due_date": null,
+   "reference_number": "KW-2968-750",
+   "requested_action": null
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.999,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7352-7059-9e5c-c97a293c479c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.059000000000000004,
+       0.14833333333333332,
+       0.132,
+       0.19333333333333333
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9942,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7352-7059-9e5c-c97a293c479c",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.069,
+       0.1575,
+       0.123,
+       0.18333333333333332
+      ],
+      "region_norm": [
+       0.059000000000000004,
+       0.14833333333333332,
+       0.132,
+       0.19333333333333333
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.978,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7352-7059-9e5c-c97a293c479c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.31715,
+       0.03571666666666667,
+       0.67488,
+       0.14675833333333335
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9936,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7352-7059-9e5c-c97a293c479c",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.302,
+       0.27416666666666667,
+       0.36,
+       0.2916666666666667
+      ],
+      "region_norm": [
+       0.05234,
+       0.20333333333333334,
+       0.93566,
+       0.3458333333333333
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7352-7059-9e5c-c97a293c479c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05431,
+       0.36166666666666664,
+       0.94069,
+       0.7883333333333333
+      ]
+     }
+    ]
+   },
+   "amount_paid": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7352-7059-9e5c-c97a293c479c",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.81,
+       0.6983333333333334,
+       0.909,
+       0.72
+      ],
+      "region_norm": [
+       0.05431,
+       0.36166666666666664,
+       0.94069,
+       0.7883333333333333
+      ]
+     }
+    ]
+   },
+   "payment_status": {
+    "confidence": 0.998,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7352-7059-9e5c-c97a293c479c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05431,
+       0.36166666666666664,
+       0.94069,
+       0.7883333333333333
+      ]
+     }
+    ]
+   },
+   "amount_due": {
+    "confidence": 0.9932,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7352-7059-9e5c-c97a293c479c",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.05431,
+       0.36166666666666664,
+       0.94069,
+       0.7883333333333333
+      ]
+     }
+    ]
+   },
+   "due_date": {
+    "confidence": 1,
+    "sources": []
+   },
+   "reference_number": {
+    "confidence": 0.9854,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7352-7059-9e5c-c97a293c479c",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.302,
+       0.23333333333333334,
+       0.469,
+       0.25
+      ],
+      "region_norm": [
+       0.05234,
+       0.20333333333333334,
+       0.93566,
+       0.3458333333333333
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 1,
+    "sources": []
+   }
+  }
+ },
+ "29-hi-notice-clean": {
+  "result": {
+   "document_type": "notice",
+   "subject": "प्रमाण पत्र जमा नहीं हुआ",
+   "sender": "आदर्श उच्च विद्यालय",
+   "recipient_name": "आशा",
+   "total_amount": null,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-22",
+   "reference_number": "PC-3320-996",
+   "requested_action": "Send the reason for the delay in submitting the transfer certificate in writing by 22/01/2027."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9987,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-773f-7c2a-b393-8592673b73f7",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.059000000000000004,
+       0.34249999999999997,
+       0.475,
+       0.3875
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9514,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-773f-7c2a-b393-8592673b73f7",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.059000000000000004,
+       0.34249999999999997,
+       0.475,
+       0.3875
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9757,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-773f-7c2a-b393-8592673b73f7",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.0344013,
+       0.024583333333333332,
+       0.9634887,
+       0.21968333333333334
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9942,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-773f-7c2a-b393-8592673b73f7",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.058,
+       0.22666666666666666,
+       0.147,
+       0.3016666666666667
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 1,
+    "sources": []
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.9867,
+    "normalized_value": "2027-01-22",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-773f-7c2a-b393-8592673b73f7",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.060000000000000005,
+       0.5316666666666666,
+       0.322,
+       0.5725
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9833,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-773f-7c2a-b393-8592673b73f7",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.0344013,
+       0.024583333333333332,
+       0.9634887,
+       0.21968333333333334
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.7718,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-773f-7c2a-b393-8592673b73f7",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.058,
+       0.48916666666666664,
+       0.453,
+       0.5325
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "30-hi-notice-dark": {
+  "result": {
+   "document_type": "notice",
+   "subject": "प्रमाण पत्र जमा नहीं हुआ",
+   "sender": "आदर्श उच्च विद्यालय",
+   "recipient_name": "रोहित वर्मा",
+   "total_amount": null,
+   "amount_paid": null,
+   "payment_status": null,
+   "amount_due": null,
+   "due_date": "2027-01-23",
+   "reference_number": "MB-2909-245",
+   "requested_action": "Send the reason for the delay in submitting the transfer certificate in writing by 23/01/2027."
+  },
+  "annotations": {
+   "document_type": {
+    "confidence": 0.9987,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7b32-7df2-8c05-7cb21f23aab2",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.059000000000000004,
+       0.3416666666666667,
+       0.475,
+       0.38833333333333336
+      ]
+     }
+    ]
+   },
+   "subject": {
+    "confidence": 0.9378,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7b32-7df2-8c05-7cb21f23aab2",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.059000000000000004,
+       0.3416666666666667,
+       0.475,
+       0.38833333333333336
+      ]
+     }
+    ]
+   },
+   "sender": {
+    "confidence": 0.9807,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7b32-7df2-8c05-7cb21f23aab2",
+      "filename": "page.jpg",
+      "bbox_norm": [
+       0.341,
+       0.058333333333333334,
+       0.657,
+       0.09583333333333334
+      ],
+      "region_norm": [
+       0.332,
+       0.05,
+       0.669,
+       0.10250000000000001
+      ]
+     }
+    ]
+   },
+   "recipient_name": {
+    "confidence": 0.9868,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7b32-7df2-8c05-7cb21f23aab2",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.058,
+       0.22666666666666666,
+       0.185,
+       0.3025
+      ]
+     }
+    ]
+   },
+   "total_amount": {
+    "confidence": 1,
+    "sources": []
+   },
+   "amount_paid": {
+    "confidence": 1,
+    "sources": []
+   },
+   "payment_status": {
+    "confidence": 0.79,
+    "sources": []
+   },
+   "amount_due": {
+    "confidence": 1,
+    "sources": []
+   },
+   "due_date": {
+    "confidence": 0.9877,
+    "normalized_value": "2027-01-23",
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7b32-7df2-8c05-7cb21f23aab2",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.060000000000000005,
+       0.5316666666666666,
+       0.322,
+       0.5725
+      ]
+     }
+    ]
+   },
+   "reference_number": {
+    "confidence": 0.9843,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7b32-7df2-8c05-7cb21f23aab2",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.059000000000000004,
+       0.16083333333333333,
+       0.302,
+       0.20083333333333334
+      ]
+     }
+    ]
+   },
+   "requested_action": {
+    "confidence": 0.79,
+    "sources": [
+     {
+      "page_num": 1,
+      "document_id": "01a2ac9e-7b32-7df2-8c05-7cb21f23aab2",
+      "filename": "page.jpg",
+      "region_norm": [
+       0.059000000000000004,
+       0.48916666666666664,
+       0.453,
+       0.5333333333333333
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

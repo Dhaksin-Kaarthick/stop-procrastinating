@@ -114,14 +114,17 @@ function checkPayment(facts: Facts): void {
     if (due !== balance) facts.amount_due = { value: String(balance), confidence: 0, status: "check", box: null };
   } else if (due !== null && (paid !== null || payment_status.value === "partly_paid")) {
     facts.amount_due = { ...amount_due, status: "check" };
-  } else if (due === null && total !== null && payment_status.value === "unpaid") {
-    facts.amount_due = { value: String(total), confidence: 0, status: "check", box: null };
+  } else if (due === null && total !== null) {
+    // No payment is mentioned, so the whole total is owed. A part payment of an unknown amount needs the user.
+    facts.amount_due = payment_status.value === "partly_paid" ? { ...total_amount, status: "check" } : { ...total_amount };
   }
 }
 
 /** Applies a correction from the user. Changing a payment detail works out the balance again. */
 export function withEdit(facts: Facts, key: FieldKey, fact: Fact): Facts {
   const next = { ...facts, [key]: fact };
+  const wholeTotalOwed = facts.amount_due.value === facts.total_amount.value && facts.amount_paid.value === null;
+  if (key === "total_amount" && wholeTotalOwed) next.amount_due = NOTHING;
   if (["total_amount", "amount_paid", "payment_status"].includes(key)) checkPayment(next);
   return next;
 }

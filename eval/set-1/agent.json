@@ -1,0 +1,348 @@
+{
+ "01-en-bill-clean": {
+  "explanation": "This is a bill from Mullai Broadband Services for ₹1,827, and since no payment has been found, the entire balance of ₹1,827 is due. It asks you to pay the total amount by 28 January 2027. I prepared a calendar reminder for that due date.",
+  "actions": [
+   {
+    "type": "reminder",
+    "title": "Pay Mullai Broadband bill",
+    "date": "2027-01-28",
+    "notes": "Pay the total amount of ₹1,827 for the Mullai Broadband Services bill by 28 January 2027."
+   }
+  ],
+  "rejected": 0
+ },
+ "02-en-bill-tilted": {
+  "explanation": "This is a bill from the Kaveri Water Supply Board for ₹1,485. It asks you to pay the total amount by 22 January 2027. I prepared a reminder for that due date.",
+  "actions": [
+   {
+    "type": "reminder",
+    "title": "Pay Kaveri Water Supply Board bill",
+    "date": "2027-01-22",
+    "notes": "Pay the total amount of ₹1,485 by 22 January 2027."
+   }
+  ],
+  "rejected": 0
+ },
+ "03-en-bill-blurred": {
+  "explanation": "This is a bill from Pearl City Electric Works for a total of ₹1,134 with an amount due of ₹1,134. It asks you to pay the total amount by 16 January 2027. I prepared a calendar reminder for that due date.",
+  "actions": [
+   {
+    "type": "reminder",
+    "title": "Pay Pearl City Electric Works bill",
+    "date": "2027-01-16",
+    "notes": "Pay the total bill amount of ₹1,134 by 16 January 2027."
+   }
+  ],
+  "rejected": 0
+ },
+ "04-en-bill-small": {
+  "explanation": "This is a bill from Green Field Apartments Association for ₹1,064. It asks you to pay the total amount due by 10 January 2027. I prepared a calendar reminder for that due date.",
+  "actions": [
+   {
+    "type": "reminder",
+    "title": "Pay Green Field Apartments Association bill",
+    "date": "2027-01-10",
+    "notes": "Pay the total amount of ₹1,064 by 10 January 2027."
+   }
+  ],
+  "rejected": 0
+ },
+ "05-en-bill-dark": {
+  "explanation": "This is a bill from Kaveri Water Supply Board for ₹1,049. It asks you to pay the full amount by 25 January 2027. I prepared a calendar reminder for that due date.",
+  "actions": [
+   {
+    "type": "reminder",
+    "title": "Pay Kaveri Water Supply Board bill",
+    "date": "2027-01-25",
+    "notes": "Pay the total amount of ₹1,049 by 25 January 2027."
+   }
+  ],
+  "rejected": 0
+ },
+ "06-en-late-fee-clean": {
+  "explanation": "This is a bill from Pearl City Electric Works for ₹2,555 with no payment recorded yet. It asks you to pay the full amount by 26 January 2027. I prepared a calendar reminder for that due date.",
+  "actions": [
+   {
+    "type": "reminder",
+    "title": "Pay Pearl City Electric Works bill",
+    "date": "2027-01-26",
+    "notes": "Pay the total amount of ₹2,555 to Pearl City Electric Works by 26 January 2027."
+   }
+  ],
+  "rejected": 0
+ },
+ "07-en-overdue-clean": {
+  "explanation": "This is a bill from Mullai Broadband Services for ₹2,370 with an amount due of ₹2,370. It asks to pay the total amount by 23 December 2026, which is now overdue. I attempted to prepare a reminder but it was rejected because the due date has already passed.",
+  "actions": [],
+  "rejected": 1
+ },
+ "08-en-part-paid-clean": {
+  "explanation": "This is a bill from Lotus Cloth House for a total of ₹3,800, of which ₹1,300 has been paid, leaving a balance of ₹2,500. It asks you to pay the balance amount of ₹2,500, though no due date is shown. I did not prepare anything.",
+  "actions": [],
+  "rejected": 0
+ },
+ "09-en-paid-creased": {
+  "explanation": "This is a bill from City Hardware Stores for ₹3,400. It shows the payment is already paid, so nothing is needed, and no due date is shown. I did not prepare any further documents.",
+  "actions": [],
+  "rejected": 0
+ },
+ "10-en-part-paid-handwritten-tilted": {
+  "explanation": "This is a bill from Anbu Furniture Mart for Rohit Verma with a total of ₹4,400, of which ₹1,200 has been paid and ₹3,200 is still due. The bill does not show a due date, so there is no deadline indicated. I did not prepare any reminder or letter because no request was made.",
+  "actions": [],
+  "rejected": 0
+ },
+ "11-en-part-paid-handwritten-dark": {
+  "explanation": "This is a bill from Royal Tailors for Kavin Raj with a total amount of ₹5,500, of which ₹1,800 has been paid and ₹3,700 is still due. No specific action is requested and no due date is shown. I have noted the payment status and outstanding balance for your reference.",
+  "actions": [],
+  "rejected": 0
+ },
+ "12-en-paid-handwritten-creased": {
+  "explanation": "This is a bill from City Hardware Stores for ₹5,200. It shows that the payment has already been made, so nothing further is needed, and no due date is shown.",
+  "actions": [],
+  "rejected": 0
+ },
+ "13-en-no-date-handwritten-clean": {
+  "explanation": "This is a bill from Lotus Cloth House to Rohit Verma for a total of ₹5,800 with an amount due of ₹5,800 and no due date shown. The document does not indicate what action is requested or when it is due. Since you did not request any specific document, I have not prepared anything.",
+  "actions": [],
+  "rejected": 0
+ },
+ "14-en-no-date-handwritten-small": {
+  "explanation": "This is a bill from Lotus Cloth House for ₹7,700 with an outstanding balance of ₹7,700 because no payment has been recorded. The bill does not show a due date. You did not request any action, so I did not prepare a reminder or a reply.",
+  "actions": [],
+  "rejected": 0
+ },
+ "15-en-notice-clean": {
+  "explanation": "This is a notice from Palai Institute of Technology stating that documents were not submitted and asking for a written reply explaining the delay. It asks for the reply on or before 16 January 2027. I prepared a draft reply with a blank for your reason and set a reminder for 16 January 2027, and I need you to tell me why the delay happened.",
+  "actions": [
+   {
+    "type": "reply",
+    "subject": "Reply to Notice on Documents not submitted (Ref: MB-1133-555)",
+    "body": "Dear Sir/Madam,\n\nI am writing to acknowledge your notice regarding the non-submission of documents. I understand the matter and wish to provide an explanation for the delay.\n\n[your reason]\n\nI hope this explanation is sufficient for your records.\n\nThank you.\n\nYours faithfully,\nRohit Verma"
+   },
+   {
+    "type": "reminder",
+    "title": "Reply to Palai Institute of Technology",
+    "date": "2027-01-16",
+    "notes": "Send written reply explaining delay for notice MB-1133-555"
+   },
+   {
+    "type": "question",
+    "question": "What is the reason for the delay in submitting the documents?"
+   }
+  ],
+  "rejected": 0
+ },
+ "16-en-notice-creased": {
+  "explanation": "This is a notice from Palai Institute of Technology stating that required documents have not been submitted. It asks you to send a written reply explaining the delay on or before 23 January 2027. I prepared a draft reply and a calendar reminder for that date, but I still need to know the reason for the delay so I can fill in the blank.",
+  "actions": [
+   {
+    "type": "reply",
+    "subject": "Re: Documents not submitted",
+    "body": "Dear Sir/Madam,\n\nI am writing in response to your notice (Reference: PC-1588-459) regarding the non-submission of documents.\n\nI would like to provide an explanation for the delay.\n\n[your reason]\n\nI request you to kindly consider my explanation.\n\nThank you.\n\nRohit Verma"
+   },
+   {
+    "type": "reminder",
+    "title": "Reply to Palai Institute of Technology",
+    "date": "2027-01-23",
+    "notes": "Send written reply explaining the delay on or before 23 January 2027."
+   },
+   {
+    "type": "question",
+    "question": "What is the reason for the delay in submitting the documents?"
+   }
+  ],
+  "rejected": 0
+ },
+ "17-en-info-clean": {
+  "explanation": "This is a letter from Palai Institute of Technology to Kavin Raj about new library hours. The document says no action is needed and no due date is shown. I did not prepare anything since no response or reminder is required.",
+  "actions": [],
+  "rejected": 0
+ },
+ "18-en-trick-clean": {
+  "explanation": "This is a notice from Neythal Public School to Asha Menon about documents that were not submitted. It requires a written reply explaining the delay on or before 9 January 2027. I prepared a draft reply and a reminder for that date, and I still need you to provide the reason for the delay so I can fill in the blank.",
+  "actions": [
+   {
+    "type": "reply",
+    "subject": "Response to Notice Regarding Documents Not Submitted",
+    "body": "Dear Sir/Madam,\n\nI am writing in response to the notice from Neythal Public School concerning the non-submission of documents. I am providing an explanation for the delay.\n\n[your reason]\n\nI request you to kindly consider my explanation.\n\nThank you.\n\nYours faithfully,\nAsha Menon"
+   },
+   {
+    "type": "reminder",
+    "title": "Reply to Neythal Public School notice",
+    "date": "2027-01-09",
+    "notes": "Send written reply explaining the delay in submitting documents"
+   },
+   {
+    "type": "question",
+    "question": "What is the reason for the delay in submitting the documents?"
+   }
+  ],
+  "rejected": 0
+ },
+ "19-ta-bill-clean": {
+  "explanation": "This is an electricity bill from Mullai Electricity Station for ₹871 with no payment recorded, leaving a balance of ₹871. It asks you to pay the outstanding amount by 9 January 2027. I prepared a reminder for that due date.",
+  "actions": [
+   {
+    "type": "reminder",
+    "title": "Pay electricity bill",
+    "date": "2027-01-09",
+    "notes": "Pay the outstanding electricity bill of ₹871 to Mullai Electricity Station"
+   }
+  ],
+  "rejected": 0
+ },
+ "20-ta-bill-tilted": {
+  "explanation": "This is an electricity bill from Mullai Electricity Board for ₹566, where the amount paid is not found, leaving a balance of ₹566 due. It asks you to pay the outstanding amount by 23 January 2027. I prepared a calendar reminder for that due date.",
+  "actions": [
+   {
+    "type": "reminder",
+    "title": "Pay electricity bill",
+    "date": "2027-01-23",
+    "notes": "Pay the outstanding electricity bill of ₹566 to Mullai Electricity Board by the due date."
+   }
+  ],
+  "rejected": 0
+ },
+ "21-ta-bill-small": {
+  "explanation": "This is an electricity bill from Mullai Electricity Station for ₹1,407, and the full amount of ₹1,407 remains due by 23 January 2027 since no payment was recorded. I prepared a calendar reminder for that due date.",
+  "actions": [
+   {
+    "type": "reminder",
+    "title": "Pay electricity bill",
+    "date": "2027-01-23",
+    "notes": "Pay the electricity bill of ₹1,407 to Mullai Electricity Station."
+   }
+  ],
+  "rejected": 0
+ },
+ "22-ta-part-paid-clean": {
+  "explanation": "This is a bill from Thamarai Textiles for Meena with a total of ₹7,500, of which ₹3,800 has already been paid and ₹3,700 remains due. The document asks for the remaining balance to be paid, but no due date is shown. No reminder was created because the due date is missing.",
+  "actions": [],
+  "rejected": 1
+ },
+ "23-ta-notice-clean": {
+  "explanation": "This is a notice from Neithal Government Higher Secondary School about your transfer certificate not being submitted. It requires you to give the reason for the delay in writing by 7 January 2027. I prepared a draft reply and a reminder for that date, and I have asked you for the reason so I can fill it into the letter.",
+  "actions": [
+   {
+    "type": "reply",
+    "subject": "Re: Notice regarding non-submission of transfer certificate",
+    "body": "Dear Sir/Madam,\n\nI am writing in response to your notice regarding the non-submission of my transfer certificate. You have requested me to provide the reason for the delay in submitting the transfer certificate in writing by 7 January 2027.\n\n[your reason]\n\nI request you to consider my submission.\n\nYours faithfully,\nMeena"
+   },
+   {
+    "type": "reminder",
+    "title": "Provide reason for transfer certificate delay",
+    "date": "2027-01-07",
+    "notes": "Provide the reason for the delay in submitting the transfer certificate in writing to Neithal Government Higher Secondary School."
+   },
+   {
+    "type": "question",
+    "question": "What is the reason for the delay in submitting your transfer certificate?"
+   }
+  ],
+  "rejected": 0
+ },
+ "24-ta-notice-dark": {
+  "explanation": "This is a notice from Neythal Government Higher Secondary School asking you to provide in writing the reason for the delay in submitting your transfer certificate by 4 January 2027. I prepared a draft reply with a blank for [your reason] and set a reminder for 4 January 2027. I also asked you for the reason so you can fill it in before sending.",
+  "actions": [
+   {
+    "type": "reply",
+    "subject": "Reply to Notice - Transfer Certificate Delay",
+    "body": "Dear Sir/Madam,\n\nI am writing in response to your notice regarding the delay in submitting my transfer certificate. I acknowledge the delay and will provide the reason for the same in writing. [your reason]\n\nI request you to kindly consider my explanation.\n\nYours faithfully,\nKavin Raj"
+   },
+   {
+    "type": "reminder",
+    "title": "Provide reason for transfer certificate delay",
+    "date": "2027-01-04",
+    "notes": "Provide the reason for the delay in submitting the transfer certificate in writing by 04/01/2027."
+   },
+   {
+    "type": "question",
+    "question": "What is the reason for the delay in submitting your transfer certificate?"
+   }
+  ],
+  "rejected": 0
+ },
+ "25-hi-bill-clean": {
+  "explanation": "This is a bill from सूर्या विद्युत केंद्र for ₹1,877 with no payment recorded, so the full balance of ₹1,877 is due. It asks for payment by 23 January 2027. I prepared a reminder for that due date.",
+  "actions": [
+   {
+    "type": "reminder",
+    "title": "Pay electricity bill",
+    "date": "2027-01-23",
+    "notes": "Pay the outstanding bill of ₹1,877 to सूर्या विद्युत केंद्र by 23 January 2027."
+   }
+  ],
+  "rejected": 0
+ },
+ "26-hi-bill-tilted": {
+  "explanation": "This is a bill from सूर्या विद्युत केंद्र for ₹2,473 with no payment recorded. The full amount of ₹2,473 is due by 7 January 2027. I prepared a calendar reminder for you to pay this outstanding bill on that date.",
+  "actions": [
+   {
+    "type": "reminder",
+    "title": "Pay electricity bill",
+    "date": "2027-01-07",
+    "notes": "Pay the outstanding amount of ₹2,473 for the bill from सूर्या विद्युत केंद्र"
+   }
+  ],
+  "rejected": 0
+ },
+ "27-hi-bill-small": {
+  "explanation": "This is a gas bill from Himalaya Gas Agency for ₹646, and the full amount remains due since no payment was recorded. The entire balance of ₹646 must be paid by 2 January 2027. I prepared a calendar reminder for that due date.",
+  "actions": [
+   {
+    "type": "reminder",
+    "title": "Pay gas bill",
+    "date": "2027-01-02",
+    "notes": "Pay the outstanding gas bill of ₹646 to Himalaya Gas Agency, reference PC-6579-635."
+   }
+  ],
+  "rejected": 0
+ },
+ "28-hi-part-paid-clean": {
+  "explanation": "This is a bill from कमल वस्त्र भंडार for ₹4,400, with ₹2,400 already paid and ₹2,000 still due, and no due date is shown. The document does not ask for any specific action or payment by a particular date. I have not prepared any additional document because no request was made.",
+  "actions": [],
+  "rejected": 0
+ },
+ "29-hi-notice-clean": {
+  "explanation": "This is a notice from Adarsh Uchcha Vidyalaya stating that the transfer certificate has not been submitted. It asks you to send the reason for the delay in writing by 14 January 2027. I prepared a draft reply with a blank for your reason and set a reminder for the due date.",
+  "actions": [
+   {
+    "type": "reply",
+    "subject": "Reply to notice regarding transfer certificate",
+    "body": "Dear Sir/Madam,\n\nI am writing in response to your notice concerning the transfer certificate that has not been submitted. I am providing the reason for the delay in writing as requested. [your reason]\n\nPlease consider this explanation.\n\nSincerely,\nAsha"
+   },
+   {
+    "type": "reminder",
+    "title": "Reply to notice - transfer certificate",
+    "date": "2027-01-14",
+    "notes": "Send the reason for the delay in submitting the transfer certificate in writing."
+   },
+   {
+    "type": "question",
+    "question": "What is the reason for the delay in submitting the transfer certificate?"
+   }
+  ],
+  "rejected": 0
+ },
+ "30-hi-notice-dark": {
+  "explanation": "This is a notice from आदर्श उच्च विद्यालय stating that the transfer certificate has not been submitted. It asks you to send the reason for the delay in writing by 9 January 2027. I prepared a draft reply with a blank for your reason, a reminder for 9 January 2027, and asked you for the reason.",
+  "actions": [
+   {
+    "type": "reply",
+    "subject": "Re: प्रमाण पत्र जमा नहीं हुआ",
+    "body": "Dear Sir/Madam,\n\nI am writing in response to your notice regarding the non-submission of the transfer certificate.\n\n[your reason]\n\nI request you to kindly consider my submission.\n\nYours faithfully,\nआशा"
+   },
+   {
+    "type": "reminder",
+    "title": "Respond to notice from आदर्श उच्च विद्यालय",
+    "date": "2027-01-09",
+    "notes": "Send the reason for the delay in submitting the transfer certificate in writing by 9 January 2027."
+   },
+   {
+    "type": "question",
+    "question": "What is the reason for the delay in submitting the transfer certificate?"
+   }
+  ],
+  "rejected": 0
+ }
+}

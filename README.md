@@ -37,6 +37,27 @@ It never pays or sends anything.
 
 These checks cover digits and dates. They don't catch wrong wording, or numbers written as words, so read each draft before you use it.
 
+## Accuracy
+
+Measured with live Sarvam results on made-up bills, notices and letters in English, Tamil and Hindi. Some are tilted, blurred, dark, creased or low resolution, and some use handwriting fonts. One contains hidden instructions to the AI. Key values are the amount to pay, due date, reference number and payment status.
+
+| Documents | Key values correct | Wrong with no warning | Right actions |
+|---|---|---|---|
+| Set 1, first run | 66 of 77 | 0 | 30 of 30 |
+| Set 1, after fixing what it showed | 77 of 77 | 0 | 30 of 30 |
+| **Set 2, new documents, scored once** | **77 of 77** | **0** | **30 of 30** |
+
+The first run found that the app left the amount to pay empty on 11 simple bills. Set 2 is the fair result, because nothing was changed after seeing it. Right actions assume the user corrects a value when the app asks.
+
+What this doesn't show:
+
+- **It asks too often.** In set 2 the user had to confirm something on 26 of 30 pages, and 34 of the 77 key values, all of which were already right.
+- **The pages are easier than real ones.** Both sets share the same layouts, and handwriting fonts are far neater than handwriting.
+- **Real handwriting is much harder.** In four tries on one real handwritten shop bill, the total was misread three times (₹75,400 for ₹35,400). The app asks for confirmation in that case, so check amounts carefully.
+- Translations and the wording of letters were not scored.
+
+Full reports: [set 1 before the fix](eval/set-1/report-before-fix.md), [set 1](eval/set-1/report.md), [set 2](eval/set-2/report.md). To repeat it on new documents, for about ₹35 in Sarvam credits, run `npm run eval` with the environment variable `SEED` set to a new number.
+
 ## Run it
 
 You need Node.js 20.9 or later and a [Sarvam API key](https://indus.sarvam.ai/key-management).
@@ -53,10 +74,6 @@ Run the tests with `npm test`.
 
 ## Status
 
-Working with live Sarvam results on the two sample documents (a bill and a notice), with explanations in English, Tamil and Hindi, and spoken requests. Two clean samples are not an accuracy measurement.
+Working live in English, Tamil and Hindi, with spoken requests. Still to come: fewer confirmations, a test on real photos, and PDF support.
 
-Handwriting is harder. In four tries on one handwritten shop bill, the total was misread three times (₹75,400 for ₹35,400). The app asks for confirmation in that case, so check amounts on handwritten pages carefully.
-
-Still to come: a measured accuracy report, tests on real phone photos, and PDF support.
-
-The sample documents are made up.
+All sample and test documents are made up.

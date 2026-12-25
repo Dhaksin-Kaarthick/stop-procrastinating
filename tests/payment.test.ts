@@ -63,9 +63,23 @@ test("confirming that a bill is paid sticks", () => {
 });
 test("saying a bill is not paid brings the total back as the balance", () => {
   const facts = withEdit(bill({ payment_status: "paid", total_amount: 1840 }), "payment_status", confirmed("unpaid"));
-  expect(facts.amount_due).toMatchObject({ value: "1840", status: "check" });
+  expect(facts.amount_due).toMatchObject({ value: "1840", status: "ok" });
 });
 test("a balance the user confirmed stays when other details change", () => {
   const facts = withEdit(withEdit(clothing(), "amount_due", confirmed("25400")), "sender", confirmed("Cloth shop"));
   expect(facts.amount_due).toMatchObject({ value: "25400", status: "confirmed" });
+});
+test("a total with no sign of payment is the amount to pay, with the same proof", () => {
+  const facts = bill({ amount_due: null, total_amount: 1840 });
+  expect(facts.amount_due).toEqual(facts.total_amount);
+  expect(facts.amount_due).toMatchObject({ value: "1840", status: "ok" });
+});
+test("a doubtful total makes the amount doubtful, and confirming it settles both", () => {
+  const facts = bill({ amount_due: null, total_amount: 7540 }, { total_amount: 0.5 });
+  expect(facts.amount_due.status).toBe("check");
+  expect(withEdit(facts, "total_amount", confirmed("3540")).amount_due).toMatchObject({ value: "3540", status: "confirmed" });
+});
+test("a part payment of an unknown amount must be checked", () => {
+  const facts = bill({ amount_due: null, total_amount: 500, payment_status: "partly_paid" });
+  expect(facts.amount_due).toMatchObject({ value: "500", status: "check" });
 });

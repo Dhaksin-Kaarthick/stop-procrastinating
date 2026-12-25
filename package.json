@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "eval": "vitest run --config eval/vitest.config.ts --no-file-parallelism"
   },
   "dependencies": {
     "next": "^16.5.3",
@@ -21,6 +22,7 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "sharp": "^0.35.6",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
