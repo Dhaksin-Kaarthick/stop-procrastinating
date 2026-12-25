@@ -9,6 +9,18 @@ export interface Translated {
   language: Language;
 }
 
+/** Translates a request that isn't in English. Returns "" if there is nothing to translate or it fails. */
+export async function requestToEnglish(request: string, toEnglish: (text: string) => Promise<string>): Promise<string> {
+  if (!/[\u0900-\u0DFF]/.test(request)) return "";
+  try {
+    const english = await toEnglish(request);
+    const allowed = new Set(numbersIn(request));
+    return numbersIn(english).every((n) => allowed.has(n)) ? english : "";
+  } catch {
+    return "";
+  }
+}
+
 /** Translates, but keeps the English if the call fails or any number changed on the way. */
 export async function safeTranslate(
   text: string,

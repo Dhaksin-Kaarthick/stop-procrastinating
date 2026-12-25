@@ -1,6 +1,7 @@
 import "server-only";
 import { randomUUID } from "node:crypto";
 import type { Chat, Message } from "./agent";
+import { audioUpload } from "./audio";
 import { EXTRACT_INSTRUCTIONS, EXTRACT_SCHEMA, toFacts, type Facts } from "./facts";
 import * as mock from "./mock";
 import type { Language } from "./translate";
@@ -101,15 +102,27 @@ export const chat: Chat = async (messages, tools) => {
   return message;
 };
 
-/** Mayura translation from English. */
+/** Sarvam Translate, for explanations. It keeps the text in one language, where Mayura's colloquial modes mix in English. */
 export async function translate(text: string, language: Language): Promise<string> {
   if (isMock) return mock.TRANSLATION[language] ?? text;
   const data = await post<{ translated_text: string }>("/translate", {
     input: text,
     source_language_code: "en-IN",
     target_language_code: language,
+    model: "sarvam-translate:v1",
+    numerals_format: "international",
+  });
+  return data.translated_text;
+}
+
+/** Mayura, for requests: it can detect the language itself. */
+export async function toEnglish(text: string): Promise<string> {
+  if (isMock) return text;
+  const data = await post<{ translated_text: string }>("/translate", {
+    input: text,
+    source_language_code: "auto",
+    target_language_code: "en-IN",
     model: "mayura:v1",
-    mode: "modern-colloquial",
     numerals_format: "international",
   });
   return data.translated_text;
@@ -139,7 +152,8 @@ export async function speak(text: string, language: Language): Promise<string> {
 export async function listen(audio: File): Promise<string> {
   if (isMock) return "Write a leave letter to my manager";
   const form = new FormData();
-  form.set("file", audio, audio.type.includes("mp4") ? "speech.mp4" : "speech.webm");
+  const { type, name } = audioUpload(audio.type);
+  form.set("file", new Blob([audio], { type }), name);
   form.set("model", "saaras:v4");
   form.set("mode", "transcribe");
   form.set("language_code", "unknown");

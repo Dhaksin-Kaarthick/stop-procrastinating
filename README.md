@@ -8,7 +8,7 @@ Being built for the Sarvam Year-End Hackathon (Dec 25 to 30, 2026), Stop Procras
 
 1. **Reads the page** and lists the amount, due date, reference number and what is being asked.
 2. **Shows its proof.** Tap a value to see it highlighted on the page.
-3. **Asks when unsure.** You must confirm a doubtful amount, date or reference before it can be used.
+3. **Asks when unsure.** You must confirm any doubtful value before it can be used.
 4. **Prepares the next step:** a calendar reminder, a reply or an application letter.
 5. **Explains it aloud** in English, Tamil or Hindi.
 
@@ -20,7 +20,8 @@ It never pays or sends anything.
 |---|---|
 | Document AI (Extract) | Reading values, with confidence and position |
 | Sarvam 105B | Agent with tool calling |
-| Mayura | Translating the explanation |
+| Sarvam Translate | Explanations in Tamil and Hindi |
+| Mayura | Turning Tamil and Hindi requests into English |
 | Bulbul v4 Flash | Reading the explanation aloud |
 | Saaras v4 | Spoken requests |
 
@@ -48,6 +49,8 @@ Run the tests with `npm test`.
 
 ## Status
 
-The app and its automated tests work with test data. Still to come: testing with live Sarvam results, a measured accuracy report, PDF support and a public link.
+Working with live Sarvam results on the two sample documents (a bill and a notice), with explanations in English, Tamil and Hindi, and spoken requests. Two clean samples are not an accuracy measurement.
+
+Still to come: a measured accuracy report, tests on real phone photos, PDF support and a public link.
 
 The sample documents are made up.

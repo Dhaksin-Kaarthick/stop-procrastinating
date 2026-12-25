@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import type { Action } from "@/lib/agent";
-import { CRITICAL, emptyFacts, type FieldKey, type Facts } from "@/lib/facts";
+import { emptyFacts, FIELD_KEYS, type FieldKey, type Facts } from "@/lib/facts";
 import { LANGUAGES, type Language, type Translated } from "@/lib/translate";
 import { ActionCard } from "./action-card";
 import { api, sendJson, toPage } from "./browser";
@@ -76,7 +76,7 @@ export default function Home() {
         if (status.facts) {
           setFacts(status.facts);
           setMock(status.mock);
-          setSelected(CRITICAL.find((key) => status.facts![key].status === "check") ?? "amount_due");
+          setSelected(FIELD_KEYS.find((key) => status.facts![key].status === "check") ?? "amount_due");
           return;
         }
         await new Promise((resolve) => setTimeout(resolve, 5000));
@@ -106,7 +106,7 @@ export default function Home() {
     requestAnimationFrame(() => document.querySelector(".marker")?.scrollIntoView({ block: "center" }));
   }
 
-  const toCheck = facts ? CRITICAL.filter((key) => facts[key].status === "check").length : 0;
+  const toCheck = facts ? FIELD_KEYS.filter((key) => facts[key].status === "check").length : 0;
   const box = facts && selected ? facts[selected].box : null;
   const canPrepare = !busy && !toCheck && (page ? Boolean(facts) : Boolean(wish.trim()));
 

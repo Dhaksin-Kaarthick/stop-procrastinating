@@ -1,5 +1,6 @@
 export const FIELD_KEYS = [
   "document_type",
+  "subject",
   "sender",
   "recipient_name",
   "amount_due",
@@ -35,6 +36,7 @@ export const EXTRACT_SCHEMA = {
       enum: ["bill", "notice", "letter", "other"],
       description: "bill asks for payment; notice asks for a response or action; letter is other correspondence",
     },
+    subject: { type: "string", description: "What the document is about, from its heading or subject line, such as: shortage of attendance" },
     sender: { type: "string", description: "Organisation or person who issued the document" },
     recipient_name: { type: "string", description: "Person the document is addressed to" },
     amount_due: { type: "number", description: "Total amount payable now, in rupees" },
@@ -86,6 +88,13 @@ export function toFacts(raw: { result?: unknown; annotations?: unknown }): Facts
   }
   return facts;
 }
+
+/** 2027-01-03 as "3 January 2027". */
+export const dateInWords = (date: string) =>
+  new Intl.DateTimeFormat("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${date}T00:00:00Z`));
+
+/** 1840 as "₹1,840". */
+export const inRupees = (amount: string) => `₹${Number(amount).toLocaleString("en-IN")}`;
 
 export function emptyFacts(): Facts {
   return toFacts({});

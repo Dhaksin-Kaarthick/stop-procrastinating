@@ -7,6 +7,7 @@ const at = (confidence: number, ...bbox_norm: number[]) => ({ confidence, source
 export const EXTRACT = {
   result: {
     document_type: "bill",
+    subject: "Electricity bill",
     sender: "Marudham Electricity Supply",
     recipient_name: "Meena Raghavan",
     amount_due: 1840,
@@ -16,6 +17,7 @@ export const EXTRACT = {
   },
   annotations: {
     document_type: at(0.97, 0.08, 0.15, 0.4, 0.18),
+    subject: at(0.96, 0.08, 0.15, 0.4, 0.18),
     sender: at(0.98, 0.08, 0.06, 0.72, 0.1),
     recipient_name: at(0.96, 0.08, 0.235, 0.4, 0.265),
     amount_due: at(0.97, 0.58, 0.64, 0.93, 0.7),

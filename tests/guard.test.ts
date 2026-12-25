@@ -1,7 +1,7 @@
 import { expect, test } from "vitest";
 import { checkReminder, findUnsupported, numbersIn } from "../src/lib/guard";
 import { buildIcs } from "../src/lib/ics";
-import { safeTranslate } from "../src/lib/translate";
+import { requestToEnglish, safeTranslate } from "../src/lib/translate";
 import { bill, TODAY } from "./helpers";
 
 const check = (text: string, facts = bill(), request = "") => findUnsupported(text, facts, request, TODAY);
@@ -42,4 +42,9 @@ test("translation is dropped if a number changes or the call fails", async () =>
   expect(await safeTranslate("Pay 1840", "ta-IN", async () => "1,840 செலுத்தவும்")).toEqual({ text: "1,840 செலுத்தவும்", language: "ta-IN" });
   expect((await safeTranslate("Pay 1840", "ta-IN", async () => "1480 செலுத்தவும்")).language).toBe("en-IN");
   expect((await safeTranslate("Pay 1840", "hi-IN", async () => { throw new Error("down"); })).text).toBe("Pay 1840");
+});
+test("requests are translated only when needed, and only if the numbers hold", async () => {
+  expect(await requestToEnglish("Leave on 28 December", async () => "x")).toBe("");
+  expect(await requestToEnglish("டிசம்பர் 28", async () => "December 28")).toBe("December 28");
+  expect(await requestToEnglish("டிசம்பர் 28", async () => "December 29")).toBe("");
 });

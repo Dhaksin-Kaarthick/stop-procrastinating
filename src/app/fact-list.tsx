@@ -1,10 +1,10 @@
 "use client";
 import { useState } from "react";
-import { CRITICAL, FIELD_KEYS, isValidValue, type Fact, type FieldKey, type Facts } from "@/lib/facts";
-import { showDate } from "./action-card";
+import { CRITICAL, dateInWords, FIELD_KEYS, inRupees, isValidValue, type Fact, type FieldKey, type Facts } from "@/lib/facts";
 
 const LABELS: Record<FieldKey, string> = {
   document_type: "Type",
+  subject: "About",
   sender: "From",
   recipient_name: "Addressed to",
   amount_due: "Amount to pay",
@@ -16,8 +16,8 @@ const ORDER: FieldKey[] = ["amount_due", "due_date", "reference_number", ...FIEL
 
 function show(key: FieldKey, value: string): string {
   if (!isValidValue(key, value)) return value;
-  if (key === "amount_due") return `₹${Number(value).toLocaleString("en-IN")}`;
-  if (key === "due_date") return showDate(value);
+  if (key === "amount_due") return inRupees(value);
+  if (key === "due_date") return dateInWords(value);
   if (key === "document_type") return value[0].toUpperCase() + value.slice(1);
   return value;
 }
@@ -34,7 +34,7 @@ export function FactList(props: {
     <ul className="facts">
       {ORDER.map((key) => {
         const fact = props.facts[key];
-        const asking = editing === key || (fact.status === "check" && CRITICAL.includes(key));
+        const asking = editing === key || fact.status === "check";
         return (
           <li key={key} className={props.selected === key ? "fact selected" : "fact"}>
             <span className="label">{LABELS[key]}</span>

@@ -1,11 +1,9 @@
 "use client";
 import { useState } from "react";
 import type { Action } from "@/lib/agent";
+import { dateInWords } from "@/lib/facts";
 import { buildIcs } from "@/lib/ics";
 import { download } from "./browser";
-
-export const showDate = (date: string) =>
-  new Intl.DateTimeFormat("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${date}T00:00:00Z`));
 
 export function ActionCard({ action }: { action: Action }) {
   if (action.type === "question") {
@@ -22,7 +20,7 @@ export function ActionCard({ action }: { action: Action }) {
       <article className="card">
         <h3>{action.title}</h3>
         <p>
-          <strong>{showDate(action.date)}</strong>, with an alert at 9 am the day before.
+          <strong>{dateInWords(action.date)}</strong>, with an alert at 9 am the day before.
         </p>
         <p>{action.notes}</p>
         <button
