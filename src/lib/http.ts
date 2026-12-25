@@ -1,20 +1,15 @@
 import "server-only";
+import { createLimiter } from "./limit";
 import { SarvamError } from "./sarvam";
 
-const used = new Map<string, number>();
+const allow = createLimiter();
 
-/**
- * Daily limit per visitor. Counts live in memory, so on a host with several
- * servers this slows abuse down but is not an exact cap.
- */
+/** Protects the Sarvam credits on the public link. */
 export function checkLimit(request: Request, kind: string, limit: number): void {
-  const day = new Date().toISOString().slice(0, 10);
   const visitor = request.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "local";
-  const key = `${day}|${kind}|${visitor}`;
-  if (used.size > 10_000) used.clear();
-  const count = (used.get(key) ?? 0) + 1;
-  if (count > limit) throw new SarvamError("You've reached today's limit for this demo. Please come back tomorrow.", 429);
-  used.set(key, count);
+  if (!allow(visitor, kind, limit, new Date().toISOString().slice(0, 10))) {
+    throw new SarvamError("Today's limit for this demo has been reached. Please come back tomorrow.", 429);
+  }
 }
 
 export const bad = (message: string) => new SarvamError(message, 400);
