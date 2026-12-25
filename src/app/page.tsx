@@ -6,6 +6,9 @@ import { LANGUAGES, type Language, type Translated } from "@/lib/translate";
 import { ActionCard } from "./action-card";
 import { api, sendJson, toPage } from "./browser";
 import { FactList } from "./fact-list";
+import FoldText from "@/react-bits/FoldText";
+import { Icon } from "./icons";
+import { PaperFan } from "./paper-fan";
 import { VoiceButton } from "./voice-button";
 
 interface Page { url: string; blob: Blob }
@@ -106,74 +109,100 @@ export default function Home() {
     requestAnimationFrame(() => document.querySelector(".marker")?.scrollIntoView({ block: "center" }));
   }
 
+  const reading = busy.startsWith("Reading");
   const toCheck = facts ? FIELD_KEYS.filter((key) => facts[key].status === "check").length : 0;
   const box = facts && selected ? facts[selected].box : null;
   const canPrepare = !busy && !toCheck && (page ? Boolean(facts) : Boolean(wish.trim()));
 
-  return (
-    <div className="shell">
-      <header>
-        <strong className="name">Stop Procrastinating</strong>
-        <label className="language">
-          <span>Explain in</span>
-          <select value={language} onChange={(event) => { setLanguage(event.target.value as Language); clearOutcome(); }}>
-            {Object.entries(LANGUAGES).map(([code, name]) => <option key={code} value={code}>{name}</option>)}
-          </select>
-        </label>
-      </header>
-      {mock && <p className="banner">Test mode: these results are made up, not from Sarvam.</p>}
+  const request = (
+    <div className="request">
+      <label className="field">
+        <span>{page ? "Anything else you need? (optional)" : "No page to show? Say what you need written"}</span>
+        <textarea rows={3} maxLength={1000} value={wish} placeholder="Such as: a leave letter to my manager for 28 December" onChange={(event) => setWish(event.target.value)} />
+      </label>
+      <div className="row">
+        <button className="button primary" disabled={!canPrepare} onClick={prepare}>Prepare it for me</button>
+        <VoiceButton onError={setError} onText={(text) => setWish((old) => (old ? `${old} ${text}` : text))} />
+      </div>
+      {toCheck > 0 && <p className="hint">Check the {toCheck === 1 ? "marked detail" : `${toCheck} marked details`} first.</p>}
+    </div>
+  );
+  const progress = (
+    <>
+      <p role="status" className="status">{busy}</p>
+      {error && <p role="alert" className="error">{error}</p>}
+    </>
+  );
+  const prepared = outcome && (
+    <section ref={results} tabIndex={-1} className="results" aria-label="Prepared for you">
+      <p className="explanation" lang={outcome.explanation.language}>{outcome.explanation.text}</p>
+      {outcome.explanation.language !== language && <p className="hint">Shown in English because the translation didn’t pass our number check.</p>}
+      <button className="button" disabled={Boolean(busy)} onClick={play}><Icon name="sound" />Listen</button>
+      {outcome.actions.length > 0 && <h2>Ready for you</h2>}
+      {outcome.actions.map((action) => <ActionCard key={`${outcome.id}-${action.type}`} action={action} />)}
+      <p className="hint">Nothing is sent or paid until you do it yourself.</p>
+    </section>
+  );
 
-      <main>
+  return (
+    <div className={page ? "site working" : "site"}>
+      <input ref={picker} type="file" accept="image/*" hidden onChange={(event) => { openFile(event.target.files?.[0]); event.target.value = ""; }} />
+      <div className="ink">
+        <header>
+          <a className="name" href="/">Stop Procrastinating</a>
+          <label className="language">
+            <span>Explain in</span>
+            <select value={language} onChange={(event) => { setLanguage(event.target.value as Language); clearOutcome(); }}>
+              {Object.entries(LANGUAGES).map(([code, name]) => <option key={code} value={code}>{name}</option>)}
+            </select>
+          </label>
+        </header>
         {!page && (
-          <section className="intro">
-            <h1>That letter you’ve been avoiding? Let’s finish it.</h1>
-            <p>Take a photo of a bill or notice. You’ll hear what it says, see where each detail came from, and get the reminder or reply ready.</p>
+          <section className="hero">
+            <div className="pitch">
+              <h1><FoldText text={"That letter you’ve been avoiding?\nLet’s finish it."} splitBy="word" fontSize="inherit" fontWeight="inherit" stagger={0.07} duration={0.7} /></h1>
+              <p>Take a photo of a bill or notice. You’ll hear what it says, see where each detail came from, and get the reminder or reply ready.</p>
+              <button className="button bright big" disabled={Boolean(busy)} onClick={() => picker.current?.click()}><Icon name="camera" />Add a photo</button>
+            </div>
+            <div className="pile">
+              <PaperFan onPick={(sample) => { if (!busy) { setPageLanguage(sample.language); void open(sample.src); } }} />
+              <p>No paper nearby? Tap any of these made-up pages to try it.</p>
+            </div>
           </section>
         )}
+      </div>
+      {mock && <p className="banner">Test mode: these results are made up, not from Sarvam.</p>}
 
-        <input ref={picker} type="file" accept="image/*" hidden onChange={(event) => { openFile(event.target.files?.[0]); event.target.value = ""; }} />
-
-        <div className={page ? "work" : "start"}>
+      {page ? (
+        <main className="work">
           <section className="paper-side" aria-label="Your document">
-            {page ? (
-              <>
-                <div className="paper">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={page.url} alt="The page you added" />
-                  {box && (
-                    <span
-                      className="marker"
-                      style={{ left: `${box[0] * 100}%`, top: `${box[1] * 100}%`, width: `${(box[2] - box[0]) * 100}%`, height: `${(box[3] - box[1]) * 100}%` }}
-                    />
-                  )}
-                </div>
-                <div className="row">
-                  <button className="button small" disabled={Boolean(busy)} onClick={() => picker.current?.click()}>Use another photo</button>
-                  <button className="button small" disabled={Boolean(busy)} onClick={() => open(page.url, 1)}>Rotate</button>
-                </div>
-              </>
-            ) : (
-              <div className="drop">
-                <button className="button primary big" disabled={Boolean(busy)} onClick={() => picker.current?.click()}>Add a photo</button>
-                <p>
-                  No paper nearby? Try a sample:{" "}
-                  <button className="link" disabled={Boolean(busy)} onClick={() => open("/samples/bill.svg")}>electricity bill</button> or{" "}
-                  <button className="link" disabled={Boolean(busy)} onClick={() => open("/samples/notice.svg")}>college notice</button>
-                </p>
-              </div>
-            )}
+            <div className={reading ? "paper reading" : "paper"}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={page.url} alt="The page you added" />
+              {box && (
+                <span
+                  key={selected}
+                  className="marker"
+                  style={{ left: `${box[0] * 100}%`, top: `${box[1] * 100}%`, width: `${(box[2] - box[0]) * 100}%`, height: `${(box[3] - box[1]) * 100}%` }}
+                />
+              )}
+            </div>
+            <div className="row">
+              <button className="button small" disabled={Boolean(busy)} onClick={() => picker.current?.click()}><Icon name="camera" />Use another photo</button>
+              <button className="button small" disabled={Boolean(busy)} onClick={() => open(page.url, 1)}><Icon name="rotate" />Rotate</button>
+            </div>
           </section>
-
           <section className="panel" aria-label="Details and help">
-            {page && !facts && (
-              <div className="card">
+            {!facts && (
+              <div className="start">
+                <h2>Is the page clear and upright?</h2>
                 <label className="field">
                   <span>Language on the page</span>
                   <select value={pageLanguage} onChange={(event) => setPageLanguage(event.target.value)}>
                     {Object.entries(PAGE_LANGUAGES).map(([code, name]) => <option key={code} value={code}>{name}</option>)}
                   </select>
                 </label>
-                <button className="button primary" disabled={Boolean(busy)} onClick={read}>Read this page</button>
+                <button className="button primary big" disabled={Boolean(busy)} onClick={read}>Read this page</button>
                 <p className="hint">The page is sent to Sarvam AI to be read. This app doesn’t keep a copy.</p>
               </div>
             )}
@@ -189,36 +218,36 @@ export default function Home() {
                 />
               </div>
             )}
-            {(facts || !page) && (
-              <div>
-                <label className="field">
-                  <span>{page ? "Anything else you need? (optional)" : "Or say what you need written"}</span>
-                  <textarea rows={3} maxLength={1000} value={wish} placeholder="Such as: a leave letter to my manager for 28 December" onChange={(event) => setWish(event.target.value)} />
-                </label>
-                <div className="row">
-                  <button className="button primary" disabled={!canPrepare} onClick={prepare}>Prepare it for me</button>
-                  <VoiceButton onError={setError} onText={(text) => setWish((old) => (old ? `${old} ${text}` : text))} />
-                </div>
-                {toCheck > 0 && <p className="hint">Check the {toCheck === 1 ? "marked detail" : `${toCheck} marked details`} first.</p>}
-              </div>
-            )}
-
-            <p role="status" className="status">{busy}</p>
-            {error && <p role="alert" className="error">{error}</p>}
-
-            {outcome && (
-              <section ref={results} tabIndex={-1} className="results" aria-label="Prepared for you">
-                <p className="explanation" lang={outcome.explanation.language}>{outcome.explanation.text}</p>
-                {outcome.explanation.language !== language && <p className="hint">Shown in English because the translation didn’t pass our number check.</p>}
-                <button className="button" disabled={Boolean(busy)} onClick={play}>Listen</button>
-                {outcome.actions.length > 0 && <h2>Ready for you</h2>}
-                {outcome.actions.map((action) => <ActionCard key={`${outcome.id}-${action.type}`} action={action} />)}
-                <p className="hint">Nothing is sent or paid until you do it yourself.</p>
-              </section>
-            )}
+            {facts && request}
+            {progress}
+            {prepared}
           </section>
-        </div>
-      </main>
+        </main>
+      ) : (
+        <main>
+          <section className="ask-first" aria-label="Ask for a letter">
+            {request}
+            {progress}
+            {prepared}
+          </section>
+          <section className="proof">
+            <div className="crop">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/samples/bill.svg" alt="A sample bill with its total, 1,840 rupees, highlighted" />
+              <span className="marker" />
+            </div>
+            <div className="claims">
+              <h2>It shows you where it read every number</h2>
+              <p>Tap an amount or date and it lights up on your page. If the app can’t point to it, it asks you instead of guessing.</p>
+              <p>It explains the page in English, Tamil or Hindi, out loud if you like.</p>
+              <p>It never pays or sends anything. You always take the last step.</p>
+            </div>
+          </section>
+          <footer>
+            <p>Built with Sarvam AI for the Sarvam Year-End Hackathon. <a href="https://github.com/Dhaksin-Kaarthick/stop-procrastinating#accuracy">See how accurate it is</a></p>
+          </footer>
+        </main>
+      )}
     </div>
   );
 }

@@ -72,6 +72,11 @@ Put your key in `.env.local`, then open http://localhost:3000. To try the screen
 
 Run the tests with `npm test`.
 
+## Design credits
+
+- Colours: [Color Hunt](https://colorhunt.co/palette/012db2ff7bd4ffa4e3ffd0f0), as blue ballpoint on pink carbon copy
+- Animations: Fold Text, Bounce Cards and Click Spark from [React Bits](https://reactbits.dev/), under [its licence](src/react-bits/LICENSE.md)
+
 ## Status
 
 Working live in English, Tamil and Hindi, with spoken requests. Still to come: fewer confirmations, a test on real photos, and PDF support.
