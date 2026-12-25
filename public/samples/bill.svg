@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1400" viewBox="0 0 1000 1400" font-family="Arial, sans-serif" fill="#1d2430">
+<rect width="1000" height="1400" fill="#fdfdfb"/>
+<text x="80" y="130" font-size="42" font-weight="700">Marudham Electricity Supply</text>
+<text x="80" y="172" font-size="20" fill="#5a6270">SAMPLE DOCUMENT. All names and numbers are made up.</text>
+<text x="80" y="244" font-size="30" font-weight="700">ELECTRICITY BILL</text>
+<path d="M80 275H930" stroke="#1d2430" stroke-width="3"/>
+<g font-size="20" fill="#5a6270"><text x="80" y="318">Name</text><text x="580" y="318">Consumer number</text><text x="80" y="420">Address</text><text x="580" y="420">Bill date</text></g>
+<g font-size="28"><text x="80" y="360">Meena Raghavan</text><text x="580" y="360">MES-0042-7715</text><text x="80" y="460">14 Lake View Street</text><text x="580" y="460">14/12/2026</text></g>
+<rect x="80" y="520" width="850" height="52" fill="#e6eaf0"/>
+<g font-size="24"><text x="100" y="555" font-weight="700">Charge</text><text x="910" y="555" text-anchor="end" font-weight="700">Rs</text>
+<text x="100" y="620">Energy charge, 310 units</text><text x="910" y="620" text-anchor="end">1,650.00</text>
+<text x="100" y="680">Fixed charge</text><text x="910" y="680" text-anchor="end">110.00</text>
+<text x="100" y="740">Electricity tax</text><text x="910" y="740" text-anchor="end">80.00</text></g>
+<path d="M80 790H930" stroke="#1d2430" stroke-width="2"/>
+<g font-size="28"><text x="80" y="955">Total amount payable</text><text x="80" y="1055">Last date to pay</text></g>
+<text x="600" y="958" font-size="46" font-weight="700">Rs 1,840.00</text>
+<text x="600" y="1056" font-size="36" font-weight="700">03/01/2027</text>
+<text x="80" y="1194" font-size="24">Pay by the last date to avoid a late fee and disconnection.</text>
+</svg>

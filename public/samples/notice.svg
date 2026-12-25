@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1400" viewBox="0 0 1000 1400" font-family="Georgia, serif" fill="#1d2430">
+<rect width="1000" height="1400" fill="#fdfdfb"/>
+<text x="500" y="130" font-size="40" font-weight="700" text-anchor="middle">Neythal College of Arts and Science</text>
+<text x="500" y="172" font-size="20" fill="#5a6270" text-anchor="middle">SAMPLE DOCUMENT. All names and numbers are made up.</text>
+<path d="M80 215H920" stroke="#1d2430" stroke-width="2"/>
+<g font-size="26"><text x="80" y="280">Ref: NCAS/ATT/318</text><text x="920" y="280" text-anchor="end">Date: 21/12/2026</text>
+<text x="80" y="380">To</text><text x="80" y="420">Arjun Selvam</text><text x="80" y="460">B.Sc. Physics, second year</text></g>
+<text x="80" y="560" font-size="30" font-weight="700">Notice: shortage of attendance</text>
+<g font-size="27"><text x="80" y="640">Your attendance this semester is below the required level.</text>
+<text x="80" y="690">Please send a written explanation, with supporting</text><text x="80" y="740">documents, to the department office on or before</text>
+<text x="80" y="800" font-weight="700">08/01/2027.</text>
+<text x="80" y="880">If we do not hear from you, you may not be allowed to sit</text><text x="80" y="930">the semester examination.</text>
+<text x="80" y="1080">Head of the Department</text><text x="80" y="1120">Department of Physics</text></g>
+</svg>
