@@ -2,6 +2,8 @@
 
 An AI agent for the paperwork you keep putting off. Take a photo of a bill or notice, hear it explained in your own language, and get the reply, letter or reminder prepared for you.
 
+**Try it:** https://stop-procrastinating-agent.vercel.app
+
 Being built for the Sarvam Year-End Hackathon (Dec 25 to 30, 2026), Stop Procrastinating track.
 
 ## What it does
@@ -51,6 +53,6 @@ Run the tests with `npm test`.
 
 Working with live Sarvam results on the two sample documents (a bill and a notice), with explanations in English, Tamil and Hindi, and spoken requests. Two clean samples are not an accuracy measurement.
 
-Still to come: a measured accuracy report, tests on real phone photos, PDF support and a public link.
+Still to come: a measured accuracy report, tests on real phone photos, and PDF support.
 
 The sample documents are made up.
